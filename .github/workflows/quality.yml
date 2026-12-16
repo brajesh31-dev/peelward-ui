@@ -29,6 +29,7 @@ jobs:
       - run: node scripts/paper-stock-browser.mjs
       - run: node scripts/signature-map-browser.mjs
       - run: node scripts/ink-pass-browser.mjs
+      - run: node scripts/proof-flip-browser.mjs
       - run: npm pack --dry-run ./components/lift-register
       - run: npm pack --dry-run ./components/registration-dial
       - run: npm pack --dry-run ./components/trim-gauge
@@ -37,3 +38,4 @@ jobs:
       - run: npm pack --dry-run ./components/paper-stock-folio
       - run: npm pack --dry-run ./components/signature-map
       - run: npm pack --dry-run ./components/ink-pass-order
+      - run: npm pack --dry-run ./components/proof-flip
