@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 482" width="730" height="482">
+<title>Lift Register: inspection recorded</title>
+<desc>A proof register of two panels. The release liner at left is empty, and the lavender film seal P-042 sits inside the register marks of the panel at right.</desc>
+<defs>
+ <pattern id="paper" width="17" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="4" r=".65" fill="#74604d" opacity=".26"/><circle cx="12" cy="11" r=".45" fill="#74604d" opacity=".25"/></pattern>
+ <pattern id="liner" width="15" height="14" patternUnits="userSpaceOnUse"><path d="M1 0v14" stroke="#98744a" stroke-width="1" opacity=".22"/></pattern>
+ <pattern id="ruler" width="14" height="10" patternUnits="userSpaceOnUse"><path d="M.5 0v7" stroke="#9d785c" stroke-width="1" opacity=".62"/></pattern>
+ <linearGradient id="film" x2="72%" y2="100%"><stop stop-color="#e6d9ef"/><stop offset="1" stop-color="#baa5c4"/></linearGradient>
+ <g id="reg" stroke="#896044" fill="none"><circle r="4"/><path d="M-8 0h16M0-8v16"/></g>
+ <g id="corners" stroke="#835d67" fill="none" stroke-width="1.65"><path d="M0 14V0h14m173 0h14v14M0 118v14h14m173 0h14v-14"/></g>
+</defs>
+<rect width="730" height="482" fill="#f4eadb"/><rect width="730" height="482" fill="url(#paper)"/>
+<path d="M24 47h682M24 427h682" fill="none" stroke="#978174"/>
+<g font-family="monospace" font-size="13" fill="#8a3d28" letter-spacing="1">
+ <text x="26" y="34">PEELWARD / PRESS DESK</text><text x="704" y="34" text-anchor="end">P—042</text>
+ <text x="26" y="450">01 READY</text><text x="200" y="450">02 LIFT</text><text x="376" y="450">03 MOVE</text><text x="704" y="450" text-anchor="end">04 PROOF CHECKED</text>
+</g>
+<path d="M540 427h166" stroke="#8a3d28" stroke-width="3"/>
+<text x="26" y="95" font-family="Georgia, serif" font-size="43" fill="#382c3c">Lift Register</text>
+<text x="704" y="92" text-anchor="end" font-size="14" font-family="sans-serif" fill="#584954">Inspection recorded. Seal placed.</text>
+<rect x="24" y="119" width="682" height="287" rx="6" fill="#dfd0c4" stroke="#9b8376"/>
+<rect x="36" y="130" width="658" height="264" fill="#f2e7d4" stroke="#b89c80"/>
+<rect x="44" y="137" width="642" height="249" fill="url(#paper)" stroke="#cbb293"/>
+<rect x="44" y="137" width="642" height="9" fill="url(#ruler)"/>
+<path d="M365 154v211" stroke="#b49779" stroke-dasharray="1.5 4"/>
+<use href="#reg" x="60" y="159"/><use href="#reg" x="670" y="159"/><use href="#reg" x="60" y="368"/><use href="#reg" x="670" y="368"/>
+<g font-size="12" font-family="monospace" fill="#604e5f" letter-spacing="1"><text x="84" y="179">01 / RELEASE LINER</text><text x="408" y="179">02 / PROOF REGISTER</text></g>
+<path d="M84 189h239m85 0h239" stroke="#bfa58d"/>
+<rect x="102" y="212" width="188" height="120" fill="#e0cba8" stroke="#a7906d"/><rect x="102" y="212" width="188" height="120" fill="url(#liner)"/>
+<text x="196" y="274" text-anchor="middle" font-family="monospace" font-size="13" fill="#765949">LINER LEFT EMPTY</text>
+<use href="#corners" x="96" y="206"/><use href="#corners" x="427" y="206"/>
+<g transform="translate(433 212)">
+ <rect x="3" y="4" width="189" height="120" fill="#654b6e" opacity=".2"/>
+ <path d="M0 10 10 0h170l9 10v101l-9 9H10L0 111Z" fill="url(#film)" stroke="#67566e" stroke-width="1.5"/>
+ <path d="M6 14 14 6h161l8 8v93l-8 7H14l-8-7Z" fill="none" stroke="#8e7798"/>
+ <rect x="16" y="17" width="16" height="16" fill="#e4b665" stroke="#9c743e"/>
+ <use href="#reg" x="24" y="25"/>
+ <text x="42" y="28" font-family="monospace" font-size="12" fill="#52425d">P—042 / PASS</text>
+ <text x="16" y="63" font-family="Georgia, serif" font-size="25" fill="#342839">Inspection</text>
+ <text x="16" y="89" font-family="Georgia, serif" font-size="25" fill="#342839">Seal</text>
+ <path d="M122 92V75m5 17V70m5 22V73m5 19V65m5 27V72m5 20V69m5 23V76m5 16V68m5 24V73m5 19V71m5 21V78" fill="none" stroke="#5d4563" stroke-width="1.3"/>
+ <text x="16" y="106" font-family="monospace" font-size="10" fill="#7b3625">VERIFY · TRANSFER</text>
+</g>
+<circle cx="643" cy="205" r="11" fill="#e2b563" stroke="#855533"/><path d="m638 205 4 4 6-8" fill="none" stroke="#4b3a32" stroke-width="1.6"/>
+<g font-size="14" font-family="sans-serif" fill="#5e4f5a"><text x="97" y="362">Sheet P—042 · matte film</text><text x="425" y="362">Inspection seal · proof checked</text></g>
+</svg>
