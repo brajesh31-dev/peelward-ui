@@ -216,6 +216,13 @@
             <a href="./components/signature-map/README.md">API guide</a>
             <a href="./components/signature-map/index.js" download="signature-map.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Signature Map GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="signature-install" tabindex="0">npm install @brajesh31-dev/signature-map@1.0.0</code>
+            <button type="button" id="copy-signature-install" hidden>Copy signature map install command</button>
+            <p id="signature-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/signature-map-v1.0.0">Signature Map release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -246,7 +253,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration','trim','ink','proof','stock']){
+for(const name of ['lift','registration','trim','ink','proof','stock','signature']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
