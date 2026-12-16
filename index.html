@@ -294,6 +294,13 @@
             <a href="./components/job-ticket/README.md">API guide</a>
             <a href="./components/job-ticket/index.js" download="job-ticket.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Job Ticket GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="ticket-install" tabindex="0">npm install @brajesh31-dev/job-ticket@1.0.0</code>
+            <button type="button" id="copy-ticket-install" hidden>Copy job ticket install command</button>
+            <p id="ticket-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/job-ticket-v1.0.0">Job Ticket release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -324,7 +331,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration','trim','ink','proof','stock','signature','passes','flip']){
+for(const name of ['lift','registration','trim','ink','proof','stock','signature','passes','flip','ticket']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
