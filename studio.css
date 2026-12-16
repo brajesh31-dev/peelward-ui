@@ -80,3 +80,10 @@ figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap
 @media (forced-colors: active) {
   .primary, .status-chip, .index-mark { border: 1px solid LinkText; }
 }
+
+.package-install{border-top:1px solid #b9a091;padding-top:.75rem;margin-top:1rem;display:grid;gap:.5rem;font-size:.875rem}
+.package-install .kicker,.package-install [role=status]{margin:0}
+.package-install [role=status]:empty{display:none}
+.package-install code{overflow-wrap:anywhere;background:#e9dbd9;color:#38253a;padding:.55rem .65rem}
+.package-install button{font:inherit;min-height:44px;width:fit-content;border:1px solid #9b6551;background:#f7eee1;color:#542d24;padding:0 .7rem;cursor:pointer}
+.package-install button:focus-visible,.package-install code:focus-visible{outline:2px solid #723f58;outline-offset:2px}
