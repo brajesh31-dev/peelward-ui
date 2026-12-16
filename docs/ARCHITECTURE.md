@@ -16,6 +16,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Signature Map sheet ordering](#signature-map-sheet-ordering)
 - [Ink Pass Order stable identities](#ink-pass-order-stable-identities)
 - [Proof Flip coordinate reflection](#proof-flip-coordinate-reflection)
+- [Job Ticket local download boundary](#job-ticket-local-download-boundary)
 
 ## Repository boundaries
 
@@ -135,3 +136,7 @@ Pass metadata and the sequence are separate. The host supplies literal labels an
 ## Proof Flip coordinate reflection
 
 The component treats the proof as a rectangle with percentages measured from the top left. On the front, use the host landmark as given. On the back, the diagram reflects x for the vertical long-axis turn or y for the horizontal short-axis turn while retaining the other coordinate. The geometry changes with face or axis, not a transform guessed from the rendered artwork. View changes emit a frozen snapshot, while host setters update silently.
+
+## Job Ticket local download boundary
+
+The component validates four fields and formats a plain-text ticket. The preview and export use the same formatter. A valid export creates a local Blob URL, starts a browser download, and revokes the URL. The component owns neither storage nor delivery beyond the attempted browser action. Do not include private production information in public demo fixtures.
