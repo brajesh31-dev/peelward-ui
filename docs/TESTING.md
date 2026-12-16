@@ -15,6 +15,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 - [Exercise Paper Stock Folio](#exercise-paper-stock-folio)
 - [Exercise Signature Map](#exercise-signature-map)
 - [Exercise Ink Pass Order](#exercise-ink-pass-order)
+- [Exercise Proof Flip](#exercise-proof-flip)
 
 ## Preview the correct artifact
 
@@ -91,3 +92,7 @@ After building the gallery, run `node scripts/signature-map-browser.mjs`. For te
 ## Exercise Ink Pass Order
 
 Run `node scripts/ink-pass-browser.mjs` against the built gallery. Move a named pass by keyboard, assert the draft changed but the committed order and event count did not, and check focus remains on the moved pass. Cancel once and apply a changed order once; mark boundary moves separately. Repeat with native button taps on a 390px reduced-motion viewport.
+
+## Exercise Proof Flip
+
+After the static build, run `node scripts/proof-flip-browser.mjs`. The default caption starts at 24%, 72%. Flip around the vertical axis and verify 76%, 72%; then choose the horizontal axis to verify 24%, 28% on the back. Verify the named button remains focused, events include immutable snapshots, and the same result can be reached by touch at 390px with reduced motion.
