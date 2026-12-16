@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Trim Gauge · Peelward UI</title><meta name="description" content="Preview safe trim margins and review artwork markers on a local print proof."><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f1e9;color:#2a4453;font:1rem/1.55 system-ui,sans-serif}main{width:min(69rem,calc(100% - 2rem));margin:2rem auto 3rem}.kicker{font:700 .75rem monospace;letter-spacing:.16em;color:#825910;text-transform:uppercase}h1{font:500 clamp(2.5rem,8vw,4.9rem)/1 Georgia,serif;margin:.3em 0 .25em;letter-spacing:-.045em}header{border-bottom:1px solid #a3afa7;margin-bottom:1rem;padding-bottom:.6rem}p{max-width:58ch}a{color:#315e76}.desk{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(12rem,1fr);gap:1rem;align-items:start}figure{margin:0;border:1px solid #a3afa7;background:#ece5d2}img{display:block;width:100%;height:auto}figcaption{padding:.6rem .75rem;font-size:.84rem}footer{border-top:1px solid #a3afa7;margin-top:1.1rem;padding-top:.7rem;overflow-wrap:anywhere}@media(max-width:660px){main{margin-top:1rem}.desk{grid-template-columns:1fr}figure{max-width:22rem}}
+</style></head><body><main><header><a href="../../index.html">Peelward gallery</a><p class="kicker">Print room / 03 · Safe-area inspection</p><h1>Trim Gauge</h1><p>Check which marked details in the Headland Trails proof sit too close to the edge. Move the inset to see the risk, then apply a margin without changing the artwork.</p></header>
+<div class="desk"><pw-trim-gauge></pw-trim-gauge><figure><img src="./demo-assets/gallery.svg" width="540" height="720" alt="An eggshell trim proof with glacier-blue inset guides and marigold crop ticks around five marked artwork positions."><figcaption>Folio 04 / a proof that keeps the original artwork intact.</figcaption></figure></div>
+<footer><a href="https://github.com/brajesh31-dev/peelward-ui/tree/main/components/trim-gauge">Component source and install documentation</a> · <a href="./index.js" download>Download standalone browser module</a></footer></main>
+<script type="module">
+import './index.js';
+document.querySelector('pw-trim-gauge').markers=[
+{id:'folio-number',label:'Folio number',x:8,y:87},
+{id:'header-rule',label:'Header rule',x:20,y:12},
+{id:'title-block',label:'Title block',x:49,y:24},
+{id:'illustration',label:'Illustration',x:58,y:51},
+{id:'edge-maker-mark',label:'Edge maker mark',x:93,y:44}
+];
+</script></body></html>
