@@ -21,6 +21,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 - [🗂️ Explore Proof Signoff](#explore-proof-signoff)
 - [📄 Explore Paper Stock Folio](#explore-paper-stock-folio)
 - [📖 Explore Signature Map](#explore-signature-map)
+- [🗃️ Explore Ink Pass Order](#explore-ink-pass-order)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -78,6 +79,12 @@ Paper Stock Folio is a specimen chooser. The host labels each paper and supplies
 [Try Signature Map](https://brajesh31-dev.github.io/peelward-ui/components/signature-map/demo.html) · [Read its component API](components/signature-map/README.md)
 
 Signature Map lays out one nested, saddle-stitched booklet, padding the page count to whole four-panel sheets. Inspect a sheet from either side to see both page numbers and explicit blanks. Binding direction switches which panel appears left or right. The map does not control duplex flip, paper feed, creep compensation, or any printer setting. It is a planning diagram, not a print command.
+
+## Explore Ink Pass Order
+
+[Try Ink Pass Order](https://brajesh31-dev.github.io/peelward-ui/components/ink-pass-order/demo.html) · [Read its component API](components/ink-pass-order/README.md)
+
+Ink Pass Order charts the intended order of a set of named passes. Move a pass up or down through the list and see its neighboring layers change. Once the sequence looks right, **Apply order** saves the ordered IDs locally. It does not schedule a machine or recommend a production ink order.
 
 ## Use it in your project
 
