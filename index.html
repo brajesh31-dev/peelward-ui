@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peelward UI | Print Room Interaction Gallery</title>
-<meta name="description" content="Peelward UI by Brajesh Kumar is a browser-native print-room gallery. Explore nine standalone controls for print proofing, from seal placement and plate alignment to sequencing ink passes and comparing both sides of a proof.">
+<meta name="description" content="Peelward UI by Brajesh Kumar is a browser-native print-room gallery. Explore ten standalone print-room components to inspect proofs, choose paper, plan ink passes, and export a local job ticket.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f4eadb">
 <link rel="canonical" href="https://brajesh31-dev.github.io/peelward-ui/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Peelward UI">
 <meta property="og:title" content="Peelward UI | A print room for the web">
-<meta property="og:description" content="Try nine browser-native print-room interactions with explicit state and accessible controls.">
+<meta property="og:description" content="Try ten browser-native print-room interactions with explicit state and accessible controls.">
 <meta property="og:url" content="https://brajesh31-dev.github.io/peelward-ui/">
 <meta property="og:image" content="https://brajesh31-dev.github.io/peelward-ui/art/peelward-cover.png">
 <meta property="og:image:width" content="1200">
@@ -42,7 +42,7 @@
     </section>
 
     <section class="catalog" aria-labelledby="catalog-title">
-      <header class="rule-heading"><h2 id="catalog-title">Interaction studies</h2><span>09 / DEMO ENTRIES</span></header>
+      <header class="rule-heading"><h2 id="catalog-title">Interaction studies</h2><span>10 / DEMO ENTRIES</span></header>
       <article id="register" class="study" aria-labelledby="register-title">
         <figure class="study-figure">
           <img src="./art/lift-register-plate.svg" width="730" height="482" alt="Inspection sheet P-042 alongside a lavender seal that has been placed in the proof register">
@@ -274,6 +274,25 @@
             <button type="button" id="copy-flip-install" hidden>Copy proof flip install command</button>
             <p id="flip-install-status" role="status"></p>
             <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-flip-v1.0.0">Proof Flip release archive and checksum</a>
+          </div>
+        </div>
+      </article>
+      <article id="job-ticket" class="study study-ticket" aria-labelledby="ticket-title">
+        <figure class="study-figure">
+          <img src="./components/job-ticket/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="A light print-job receipt with a perforated release edge and four clearly labelled metadata rows.">
+          <figcaption><span>PLATE J / HANDOFF</span><span>LOCAL PLAIN-TEXT TICKET</span></figcaption>
+        </figure>
+        <div class="study-body">
+          <div class="study-meta"><span class="index-mark">10</span><span class="status-chip">Component study</span></div>
+          <h3 id="ticket-title">Job Ticket</h3>
+          <p>Enter the job identifier, title, quantity, and stock. Preview the handoff slip, then download a plain-text copy without sending data anywhere.</p>
+          <ul class="capabilities" aria-label="Input and state support">
+            <li>Native form controls</li><li>Preview disclosure</li><li>Local text download</li><li>No persistence</li>
+          </ul>
+          <a class="primary" href="./components/job-ticket/demo.html">Try the job ticket</a>
+          <div class="study-links">
+            <a href="./components/job-ticket/README.md">API guide</a>
+            <a href="./components/job-ticket/index.js" download="job-ticket.js">Download JS</a>
           </div>
         </div>
       </article>
