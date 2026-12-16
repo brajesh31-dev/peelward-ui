@@ -15,6 +15,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 ## Contents
 
 - [🪪 Explore Lift Register](#explore-lift-register)
+- [🎯 Explore Registration Dial](#explore-registration-dial)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -36,6 +37,12 @@ Peelward is a small collection of browser-native Web Components. Its first study
 | Record a formal approval | Use your existing authenticated workflow, not this demo. | A production record must come from your app, with the appropriate identity and audit policy. |
 
 Use a regular button for routine or frequent confirmations. Use a persistent task list if the user needs to see many outstanding approvals. The register makes sense when the transfer itself helps explain which item is being checked.
+
+## Explore Registration Dial
+
+[Try Registration Dial](https://brajesh31-dev.github.io/peelward-ui/components/registration-dial/demo.html) · [Read its component API](components/registration-dial/README.md)
+
+Registration Dial is a separate control for aligning two printed ink layers instead of transferring an inspection seal. It displays fixed reference marks and a provisional overprint, lets the operator enter signed horizontal and vertical offsets, and only accepts them when **Apply alignment** is used. Cancel restores the last applied position; resetting to zero returns to the registered origin. The component does not change a printer or write a document.
 
 ## Use it in your project
 
