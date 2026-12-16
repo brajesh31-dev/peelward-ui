@@ -16,6 +16,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 
 - [🪪 Explore Lift Register](#explore-lift-register)
 - [🎯 Explore Registration Dial](#explore-registration-dial)
+- [📐 Explore Trim Gauge](#explore-trim-gauge)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -43,6 +44,12 @@ Use a regular button for routine or frequent confirmations. Use a persistent tas
 [Try Registration Dial](https://brajesh31-dev.github.io/peelward-ui/components/registration-dial/demo.html) · [Read its component API](components/registration-dial/README.md)
 
 Registration Dial is a separate control for aligning two printed ink layers instead of transferring an inspection seal. It displays fixed reference marks and a provisional overprint, lets the operator enter signed horizontal and vertical offsets, and only accepts them when **Apply alignment** is used. Cancel restores the last applied position; resetting to zero returns to the registered origin. The component does not change a printer or write a document.
+
+## Explore Trim Gauge
+
+[Try Trim Gauge](https://brajesh31-dev.github.io/peelward-ui/components/trim-gauge/demo.html) · [Read its component API](components/trim-gauge/README.md)
+
+Trim Gauge inspects safe margins, rather than moving a plate or sealing a proof. Pass marked positions as percentages in a normalized artwork box. A point on the guide is included in the safe area. The visible count and marker list explain what the current preview would flag. Applying a margin updates the local judgment only: it does not physically trim artwork, modify files, or certify a design.
 
 ## Use it in your project
 
