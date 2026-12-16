@@ -138,6 +138,13 @@
             <a href="./components/ink-limit-card/README.md">API guide</a>
             <a href="./components/ink-limit-card/index.js" download="ink-limit-card.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Ink Limit Card GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="ink-install" tabindex="0">npm install @brajesh31-dev/ink-limit-card@1.0.0</code>
+            <button type="button" id="copy-ink-install" hidden>Copy ink limit card install command</button>
+            <p id="ink-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-limit-card-v1.0.0">Ink Limit Card release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -168,7 +175,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration','trim']){
+for(const name of ['lift','registration','trim','ink']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
