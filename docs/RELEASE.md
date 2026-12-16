@@ -7,6 +7,7 @@ Treat the gallery, versioned GitHub archive, GitHub Packages publication, and fi
 - [Establish the candidate](#establish-the-candidate)
 - [Run the quality gates](#run-the-quality-gates)
 - [Verify each distribution channel](#verify-each-distribution-channel)
+- [Publish a starter snapshot](#publish-a-starter-snapshot)
 - [Handle a failed or partial release](#handle-a-failed-or-partial-release)
 
 ## Establish the candidate
@@ -39,6 +40,12 @@ Verify the staged gallery and actual demo using mouse or touch, native buttons, 
 | Final template | Once the completed project passes all gates, verify the repository's template setting, its intended contents, and a fresh copy or local archive test. If a template snapshot is published, verify its checksum and scope independently. |
 
 For an npm-style archive, run `npm pack --dry-run --json` from the actual component folder as a first file-list check. A dry run is not a release. Use a clean consumer directory with no workspace symlinks or global dependencies. Do not put registry credentials in shell examples, source files, or reports. **Do not publish to public npmjs.com as part of this project workflow.** Install commands and release links appear only after their individual targets are verified.
+
+## Publish a starter snapshot
+
+The starter is a source archive for a new project, not a runtime package. Confirm the repository offers **Use this template**, that all ten component releases are public, and that the release workflow is run on the exact last verified main revision. It packages only tracked files, checks the zip's paths and required component sources, expands it into a clean temporary project, then installs development tools and runs the unit, documentation, and build checks. The zip and its SHA-256 checksum are separate release assets. The template never publishes to npmjs.com or the GitHub npm registry.
+
+If a Pages deployment fails before picking up an uploaded artifact, inspect the deployment job and confirm the static build completed. Reruns use a distinct artifact name for each attempt, so the deployment cannot pick up the prior attempt's upload by name. Reconfirm Pages revision from the public URL before approving a release.
 
 ## Handle a failed or partial release
 
