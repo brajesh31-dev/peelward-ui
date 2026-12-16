@@ -15,6 +15,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Paper Stock Folio preview and committed stock](#paper-stock-folio-preview-and-committed-stock)
 - [Signature Map sheet ordering](#signature-map-sheet-ordering)
 - [Ink Pass Order stable identities](#ink-pass-order-stable-identities)
+- [Proof Flip coordinate reflection](#proof-flip-coordinate-reflection)
 
 ## Repository boundaries
 
@@ -130,3 +131,7 @@ A nested saddle-stitched signature uses four panels per sheet. If the requested 
 ## Ink Pass Order stable identities
 
 Pass metadata and the sequence are separate. The host supplies literal labels and stable pass IDs. Moving a pass updates a draft array, not the committed order and not its metadata. Restore the previous array on Cancel and emit a frozen ordered array once on a changed Apply. A drag gesture is not necessary for any part of the operation, and the local sequence is not a print command.
+
+## Proof Flip coordinate reflection
+
+The component treats the proof as a rectangle with percentages measured from the top left. On the front, use the host landmark as given. On the back, the diagram reflects x for the vertical long-axis turn or y for the horizontal short-axis turn while retaining the other coordinate. The geometry changes with face or axis, not a transform guessed from the rendered artwork. View changes emit a frozen snapshot, while host setters update silently.
