@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">An eggshell inspection slip with three numbered checkpoints and an indigo signoff coupon</title>
+<defs><pattern id="grain" width="19" height="16" patternUnits="userSpaceOnUse"><path d="M2 3h1m9 6h1" stroke="#5d554b" opacity=".16"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#e7dfcd"/><path d="M0 0h540v720H0z" fill="url(#grain)"/>
+<path d="M33 34h474v651H33z" fill="none" stroke="#a29276"/>
+<g fill="#434668" font-family="Georgia,serif"><text x="55" y="80" font-size="21" letter-spacing="4">PEELWARD</text><text x="55" y="135" font-size="44">Proof Signoff</text></g>
+<path d="M55 151h430m-430 473h430" stroke="#94836a"/>
+<g transform="translate(82 187) rotate(-5 184 187)">
+ <rect x="7" y="10" width="367" height="394" fill="#635746" opacity=".2"/>
+ <path d="M0 0h367v374l-20 20H0z" fill="#fbf4e2" stroke="#a39177"/>
+ <path d="M13 14h341v358H13z" fill="none" stroke="#dfcfb1"/>
+ <text x="27" y="41" font-family="monospace" font-size="14" letter-spacing="1.4" fill="#71563d">P-05 / INSPECTION SLIP</text>
+ <text x="27" y="80" font-family="Georgia,serif" font-size="29" fill="#424664">Review checkpoints</text>
+ <path d="M27 102h313m-313 53h313m-313 53h313m-313 53h313" stroke="#b6a68a"/>
+ <g font-family="Georgia,serif" font-size="18" fill="#3a3e5b">
+ <text x="85" y="135">Registration aligned</text><text x="85" y="188">Trim guides reviewed</text><text x="85" y="241">Ink coverage noted</text>
+ </g>
+ <g font-family="monospace" font-size="12" fill="#72573d"><text x="31" y="135">01</text><text x="31" y="188">02</text><text x="31" y="241">03</text></g>
+ <path d="M58 120h16v16H58zM58 173h16v16H58zM58 226h16v16H58z" fill="#f8ecce" stroke="#676b8d"/>
+ <path d="m60 125 5 6 11-13m-16 60 5 6 11-13" fill="none" stroke="#50557f" stroke-width="2"/>
+ <path d="M27 287h313" stroke="#a7977d" stroke-dasharray="4 4"/>
+ <path d="M27 301h313v60H27z" fill="#e4deed" stroke="#a19ab3"/><path d="M27 301h5v60h-5z" fill="#555782"/>
+ <text x="43" y="326" fill="#4d4b74" font-family="monospace" font-size="14" letter-spacing="1">SIGNOFF RECORDED</text>
+ <text x="43" y="347" fill="#544f68" font-family="Georgia,serif" font-size="14">Two required checkpoints marked.</text>
+</g>
+<text x="55" y="653" fill="#5b4c55" font-family="monospace" font-size="14" letter-spacing="1.5">REVIEW SLIP / LOCAL RECORD</text>
+</svg>
