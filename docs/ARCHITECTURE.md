@@ -9,6 +9,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Events and consumer ownership](#events-and-consumer-ownership)
 - [Registration Dial preview and applied offset](#registration-dial-preview-and-applied-offset)
 - [Trim Gauge marker classification](#trim-gauge-marker-classification)
+- [Ink Limit Card arithmetic and state](#ink-limit-card-arithmetic-and-state)
 - [Add a control](#add-a-control)
 
 ## Repository boundaries
@@ -92,3 +93,20 @@ flowchart LR
 ```
 
 Keep a host export or proof judgment separate from the visual classification. A marker represents a point, not the full extent of a line of text or an image. Don't claim that every element inside the guide will survive a production cut unless the host can verify that independently.
+
+
+## Ink Limit Card arithmetic and state
+
+The card adds four normalized channel values to get a coverage total. The cap comes from the host. The difference is total minus cap and is expressed in percentage points; neither a below-cap result nor the swatch drawing validates a proof, profile, paper or device. Changing host settings can change the summary without a user event.
+
+```mermaid
+flowchart LR
+  Fields["Four integer channel inputs"] --> Draft["Provisional channel values"]
+  Cap["Host-provided cap"] --> Summary["Total and signed difference"]
+  Draft --> Summary
+  Draft --> Apply["Explicit valid Apply"]
+  Apply --> Value["Applied snapshot and one change event"]
+  Draft --> Cancel["Cancel restores applied channels"]
+```
+
+Keep the numerical summary and the applied snapshot separate. An above-cap preview remains informational. An embedding application may enforce its own workflow rules after checking the relevant production data.
