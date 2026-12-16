@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="t">
+<title id="t">An eggshell trim proof with glacier-blue inset guides and marigold crop ticks around five marked artwork positions</title>
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h16M0 0v16" fill="none" stroke="#90aaa6" stroke-width=".65" opacity=".47"/></pattern><pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse"><path d="M2 3h1m9 5h1" stroke="#566b64" opacity=".12"/></pattern></defs>
+<path fill="#e9ecdf" d="M0 0h540v720H0z"/><path fill="url(#grain)" d="M0 0h540v720H0z"/><path fill="none" stroke="#92a79f" d="M32 34h476v652H32z"/>
+<g fill="#2b5267" font-family="Georgia,serif"><text x="54" y="78" font-size="21" letter-spacing="4">PEELWARD</text><text x="54" y="129" font-size="44">Trim Gauge</text></g>
+<path d="M54 152h432m-432 472h432" stroke="#8c9f94"/>
+<g transform="translate(64 192) rotate(-4 205 194)">
+<rect x="7" y="8" width="412" height="384" fill="#476564" opacity=".18"/>
+<rect width="412" height="384" fill="#f8f2dd" stroke="#8ca49f"/>
+<rect x="12" y="13" width="388" height="356" fill="url(#grid)"/>
+<text x="205" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#345c72">Headland trails</text>
+<path d="M38 70h339" stroke="#7f9f9e"/>
+<path d="M31 282c34-21 49-38 63-48s24-8 39-21 30-2 47-23 18-26 31-28 25 15 36 13 24-17 42-11 19 15 36 9 21-11 51-14 M34 294c44-18 54-34 83-38s27-19 49-21 38-20 58-19 29 10 55 1 44-13 95-17 M36 305c19-1 41-17 83-23 29-4 43-18 68-18s34-12 59-11 43 7 80-2c18-4 33-9 49-6 M36 314c42-5 43-12 88-16 30-3 47-14 82-14 29 0 35-9 64-6 28 2 57 2 103-9" fill="none" stroke="#568092" stroke-width="2"/>
+<path d="M263 182c1-16 13-28 27-28s27 10 28 24" fill="none" stroke="#a77521" stroke-width="1.5"/>
+<path d="M47 47h318v290H47z" fill="none" stroke="#497c8f" stroke-dasharray="6 5"/>
+<path d="M47 66V47h19m280 0h19v19M47 318v19h19m280 0h19v-19" fill="none" stroke="#a76f19" stroke-width="4"/>
+<g font-family="monospace" text-anchor="middle" font-size="14" font-weight="bold">
+<g fill="#f4d79c" stroke="#8b601d"><rect x="24" y="324" width="21" height="21" rx="2"/><rect x="374" y="159" width="21" height="21" rx="2"/></g>
+<g fill="#fef7de" stroke="#518191"><circle cx="82" cy="51" r="11"/><circle cx="202" cy="99" r="11"/><circle cx="239" cy="197" r="11"/></g>
+<g fill="#3d5356"><text x="35" y="340">1</text><text x="82" y="56">2</text><text x="202" y="104">3</text><text x="239" y="202">4</text><text x="385" y="175">5</text></g></g>
+<text x="205" y="364" text-anchor="middle" fill="#446573" font-family="monospace" font-size="12" letter-spacing="2">PROOF / FOLIO 04</text>
+</g>
+<text x="54" y="653" fill="#315b71" font-family="monospace" font-size="14" letter-spacing="1">SAFE MARGIN / 10%</text>
+<text x="486" y="653" text-anchor="end" fill="#795411" font-family="monospace" font-size="14" letter-spacing="1">02 AT RISK</text>
+</svg>
