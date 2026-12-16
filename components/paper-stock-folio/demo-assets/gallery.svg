@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Three fanned paper specimens with distinct fiber, vellum, and board surfaces on a light print studio folio</title>
+<defs>
+<pattern id="grain" width="19" height="16" patternUnits="userSpaceOnUse"><path d="M2 3h1m9 6h1" stroke="#5f5848" opacity=".15"/></pattern>
+<pattern id="fiber" width="37" height="26" patternUnits="userSpaceOnUse"><path d="m5 8 3-1m14 14 5 1m-7-18 3 3m10 9h3" stroke="#9c8057" opacity=".47"/><circle cx="13" cy="17" r=".8" fill="#a89169"/></pattern>
+<pattern id="vellum" width="22" height="18" patternUnits="userSpaceOnUse"><path d="M0 0h22" stroke="#fcf9e8" opacity=".8"/><path d="M7 13h1" stroke="#779693" opacity=".58"/></pattern>
+<pattern id="board" width="25" height="24" patternUnits="userSpaceOnUse"><path d="m3 20 4-3m8-5 4-5m3 17 2-4m-22-15 4-1" stroke="#987749" opacity=".6"/><path d="m8 18 4 1m6 3 3-2" stroke="#f4e5bd" opacity=".7"/></pattern>
+</defs>
+<path fill="#e9e6d7" d="M0 0h540v720H0z"/><path fill="url(#grain)" d="M0 0h540v720H0z"/><path fill="none" stroke="#9d9e88" d="M34 34h472v651H34z"/>
+<g fill="#365850" font-family="Georgia,serif"><text x="54" y="79" font-size="21" letter-spacing="4">PEELWARD</text><text x="54" y="133" font-size="41">Paper Stock Folio</text></g>
+<path d="M54 152h432m-432 472h432" stroke="#8d9683"/>
+<g transform="translate(93 208) rotate(-15 166 106)">
+ <rect x="8" y="12" width="338" height="218" fill="#6c634d" opacity=".22"/>
+ <rect width="338" height="218" fill="#d9c392" stroke="#95805a" stroke-width="2"/><rect x="1" y="1" width="335" height="210" fill="url(#board)" stroke="#e5d2a6"/>
+ <path d="M8 209h322m-322 4h320" stroke="#b29a6b"/><text x="20" y="41" fill="#664f32" font-family="monospace" font-size="15" letter-spacing="2">03 / MATTE BOARD</text>
+</g>
+<g transform="translate(131 258) rotate(12 155 110)">
+ <rect x="8" y="11" width="322" height="217" fill="#50685e" opacity=".2"/>
+ <rect width="322" height="217" fill="#c9d8d2" stroke="#8a9d96"/><rect x="1" y="1" width="318" height="213" fill="url(#vellum)" stroke="#e8eee4"/>
+ <path d="M21 65h278M21 81h278" stroke="#87a49c" opacity=".58"/><text x="19" y="41" fill="#456b64" font-family="monospace" font-size="15" letter-spacing="2">02 / CLOUD VELLUM</text>
+</g>
+<g transform="translate(87 334) rotate(-4 188 115)">
+ <rect x="10" y="12" width="361" height="224" rx="1" fill="#655d48" opacity=".22"/>
+ <path d="M0 0h361v224H0z" fill="#c3a880" stroke="#a78c62" stroke-width="2"/>
+ <path d="M2 1h357v211H2z" fill="#f5e9cc" stroke="#fcf2d7"/><path d="M2 1h357v211H2z" fill="url(#fiber)"/>
+ <path d="M4 215h351m-351 4h351M24 56h313m-313 91h313" stroke="#aa956d"/>
+ <text x="23" y="35" fill="#6b5c3c" font-family="monospace" font-size="15" letter-spacing="2">01 / FIBER DESK</text>
+ <text x="25" y="117" fill="#4a5843" font-family="Georgia,serif" font-size="39">Cotton Rag</text>
+ <text x="26" y="179" fill="#67563f" font-family="monospace" font-size="15">320 GSM / UNCOATED</text>
+</g>
+<text x="55" y="654" fill="#5d6452" font-family="monospace" font-size="14" letter-spacing="1.3">STUDIO SPECIMENS / S-06</text>
+</svg>
