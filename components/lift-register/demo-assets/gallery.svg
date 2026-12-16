@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">A lavender inspection seal curls free from a matte liner beside a rust-labelled proof register</title>
+<defs>
+<pattern id="grain" width="13" height="19" patternUnits="userSpaceOnUse"><path d="M1 3h1m8 9h1" stroke="#725753" opacity=".17"/></pattern>
+<pattern id="liner" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0v16" stroke="#c9ac92" stroke-width="2"/></pattern>
+<pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#bb947b"/></pattern>
+</defs>
+<path d="M0 0h540v720H0z" fill="#eadccc"/><path d="M0 0h540v720H0z" fill="url(#grain)"/>
+<path d="M35 33h470v652H35z" fill="none" stroke="#aa9183"/>
+<g fill="#392b41" font-family="Georgia,serif"><text x="54" y="74" font-size="20" letter-spacing="4">PEELWARD</text><text x="54" y="127" font-size="42">Lift Register</text></g>
+<path d="M54 148h432m-432 464h432" stroke="#aa9183"/>
+<g transform="translate(91 196) rotate(-5 145 102)">
+<rect x="7" y="9" width="327" height="231" rx="3" fill="#6c4e55" opacity=".18"/>
+<rect width="327" height="231" rx="3" fill="#e4d3b7" stroke="#a88979"/>
+<rect x="11" y="11" width="305" height="209" fill="url(#liner)"/>
+<path d="M22 23h19m-19 0v19m281-19h-19m19 0v19M22 206h19m-19 0v-19m281 19h-19m19 0v-19" stroke="#876c77" fill="none" stroke-width="2"/>
+</g>
+<g transform="translate(105 208) rotate(2 130 84)">
+<path d="M11 9h157l121 103v75l-12 13H11L1 189V19z" fill="#967d9a" stroke="#75617e"/>
+<path d="M11 1h157l121 103v75l-12 13H11L1 182V12z" fill="#d3c2da" stroke="#715b7c" stroke-width="2"/>
+<path d="M20 19h20v21H20z" fill="#e7b862" stroke="#957345"/><path d="M23 30h14m-7-7v14" stroke="#704b38"/>
+<text x="48" y="34" fill="#594765" font-family="monospace" font-size="16">P-042 / PASS</text>
+<g fill="#392b41" font-family="Georgia,serif" font-size="33"><text x="18" y="81">Inspection</text><text x="18" y="122">Seal</text></g>
+<path d="M173 155v-23m7 23v-28m8 28v-20m7 20v-30m8 30v-22m8 22v-33m8 33v-22m8 22v-25m8 25v-35m8 35v-21m8 21v-33" stroke="#6f5b77" stroke-width="3"/>
+<text x="18" y="165" fill="#873b32" font-family="monospace" font-size="14">VERIFY · TRANSFER</text>
+<path d="M168 1Q219 24 289 104L161 80z" fill="#a8899f" opacity=".9" transform="translate(4 8)"/>
+<path d="M168 1Q219 24 289 104L150 74z" fill="#eee0d4" stroke="#8c7089" stroke-width="2"/>
+<path d="M168 1Q219 24 289 104L201 78z" fill="#b89bc0"/><path d="M168 1L150 74 289 104" fill="none" stroke="#fcf0db" stroke-width="3"/>
+</g>
+<g transform="translate(190 448) rotate(3 141 67)">
+<rect x="5" y="6" width="281" height="131" fill="#6a4b52" opacity=".15"/>
+<rect width="281" height="131" fill="#f5e7cf" stroke="#a88979"/>
+<rect x="8" y="8" width="265" height="115" fill="url(#dots)"/>
+<path d="M133 46h16m-8-8v16" stroke="#a56643" stroke-width="2"/>
+<text x="141" y="78" text-anchor="middle" fill="#873b32" font-family="monospace" font-size="16">PROOF CHECKED</text>
+</g>
+<text x="54" y="651" fill="#644255" font-family="monospace" font-size="15" letter-spacing="1.5">P-042 / PRINT ROOM STUDY 01</text>
+</svg>
