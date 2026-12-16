@@ -11,6 +11,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy signature map install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#signature-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/signature-map@1.0.0');
+  }
   await page.getByRole('link',{name:'Try the signature map',exact:true}).click();
   await page.evaluate(()=>customElements.whenDefined('pw-signature-map'));
   const card=page.locator('pw-signature-map');
@@ -22,7 +27,7 @@ async function open(options){
 try{
   for(let i=0;;i++){try{if((await fetch(base)).ok)break;}catch(e){if(i===49)throw e;}if(i===49)throw Error('No preview server');await new Promise(r=>setTimeout(r,70));}
   browser=await chromium.launch({executablePath:process.env.PEELWARD_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   assert.deepEqual(await d.panels(),[null,1]);
   await d.choice('Side').selectOption('back');
   assert.deepEqual(await d.panels(),[2,null]);
