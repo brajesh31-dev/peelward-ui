@@ -9,6 +9,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Reduced motion and legibility](#reduced-motion-and-legibility)
 - [Verify on the actual page](#verify-on-the-actual-page)
 - [Align by numbers instead of dragging](#align-by-numbers-instead-of-dragging)
+- [Read trim risks without color](#read-trim-risks-without-color)
 
 ## Equivalent paths
 
@@ -48,3 +49,10 @@ Automated roles, focus, and event checks are useful evidence; they are not a scr
 Registration Dial names the horizontal and vertical numeric fields separately, with signed values and a known integer step. The preview must be understandable without distinguishing cobalt from coral. Read the draft state and committed state separately, and provide named Apply, Cancel preview, and Reset to zero controls rather than forcing a drag or a timed gesture.
 
 Set an offset, cancel it, and check that the committed result did not change. Set a different offset and apply it with Enter or a tap. The accepted status should remain readable when motion is reduced or disabled.
+
+
+## Read trim risks without color
+
+The illustration uses glacier-blue guides and contrasting crop ticks, but every marker also belongs to a named textual list with a readable status. The title of a marker and whether it is safe must remain available without relying on color or precise pointer placement.
+
+Use the native Safe margin slider with arrows, Home, and End, then compare the preview and applied values. Cancel preview restores the last applied guide. A count changing while the slider moves is not confirmation that a cut happened. Ensure focus, exact values, and the named Apply action are available without any motion.
