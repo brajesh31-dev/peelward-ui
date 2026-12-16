@@ -109,3 +109,7 @@ figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap
 .study-stock .study-figure{background:#e1d9cb}
 .study-stock .study-figure img{max-height:37rem;object-fit:contain;background:#f3ebdd}
 .study-stock .index-mark{background:#c8ab81;color:#352c23}
+
+.study-signature .study-figure{background:#e6d8d3}
+.study-signature .study-figure img{max-height:37rem;object-fit:contain;background:#eee4d7}
+.study-signature .index-mark{background:#dcaeb5;color:#4b2d32}
