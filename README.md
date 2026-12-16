@@ -43,7 +43,20 @@ Use a regular button for routine or frequent confirmations. Use a persistent tas
 | --- | --- | --- |
 | Browser module | Available from the source tree; the gallery offers a standalone JavaScript download. | Copy `components/lift-register/index.js` as `lift-register.js`, then serve it alongside your page. |
 | GitHub Pages | The gallery and demo links use the canonical project URLs above. | Use them for interactive examples, not as proof that a package is released. |
-| GitHub Packages and versioned archives | Separate publication channels; this README does not advertise an unverified version. | Use package commands or archive links only once the gallery lists a verified release. |
+| GitHub Packages | Verified `@brajesh31-dev/lift-register@1.0.0`. | Configure the scoped GitHub registry below. |
+| GitHub Release | [Lift Register v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/lift-register-v1.0.0) includes a checksummed tarball. | Download and verify it, then use `npm install ./brajesh31-dev-lift-register-1.0.0.tgz` if you prefer no registry configuration. |
+
+For the GitHub Packages route, point only this scope at GitHub. If your registry client needs credentials, configure them separately and never commit them.
+
+```ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+```
+
+```sh
+npm install @brajesh31-dev/lift-register@1.0.0
+```
+
+This is not a release on the public npm registry.
 
 ### A minimal integration
 
