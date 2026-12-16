@@ -11,6 +11,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy ink limit card install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#ink-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/ink-limit-card@1.0.0');
+  }
   await page.getByRole('link',{name:/Try the ink limit card/i}).click();
   await page.evaluate(()=>customElements.whenDefined('pw-ink-limit-card'));
   const card=page.locator('pw-ink-limit-card');
@@ -22,7 +27,7 @@ async function open(options){
 try{
   for(let i=0;;i++){try{if((await fetch(base)).ok)break;}catch(e){if(i===49)throw e;}if(i===49)throw Error('No preview server');await new Promise(r=>setTimeout(r,70));}
   browser=await chromium.launch({executablePath:process.env.PEELWARD_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   const starting={cyan:80,magenta:68,yellow:55,key:44};
   assert.deepEqual(await d.state(),starting);
   assert.deepEqual(await d.card.evaluate(e=>e.summary),{total:247,cap:280,delta:-33,status:'below'});
