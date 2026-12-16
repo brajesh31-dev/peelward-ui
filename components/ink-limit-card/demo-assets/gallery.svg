@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Four separate ink swatches and a stacked CMYK coverage strip on warm parchment, with the total cap marked</title>
+<defs><pattern id="grain" width="19" height="13" patternUnits="userSpaceOnUse"><path d="M3 4h1m7 7h1" stroke="#6e5245" opacity=".15"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8l8-8" stroke="#f7ebcb" stroke-width="1" opacity=".24"/></pattern></defs>
+<path fill="#eee0c9" d="M0 0h540v720H0z"/><path fill="url(#grain)" d="M0 0h540v720H0z"/><path d="M33 34h474v652H33z" fill="none" stroke="#a88e75"/>
+<g fill="#473333" font-family="Georgia,serif"><text x="54" y="80" font-size="21" letter-spacing="4">PEELWARD</text><text x="54" y="135" font-size="44">Ink Limit Card</text></g>
+<path d="M54 153h432m-432 470h432" stroke="#a89177"/>
+<g transform="translate(75 204) rotate(-4 196 114)">
+<rect x="6" y="9" width="386" height="223" fill="#704c43" opacity=".23"/>
+<rect width="386" height="223" fill="#fcf1da" stroke="#ab9277"/>
+<text x="19" y="26" font-family="monospace" font-size="13" letter-spacing="2" fill="#755448">I-04 / SEPARATION SWATCHES</text>
+<path d="M19 43h78v111H19z" fill="#4e8ca2"/><path d="M109 43h78v111h-78z" fill="#a65e80"/><path d="M199 43h78v111h-78z" fill="#ddb54b"/><path d="M289 43h78v111h-78z" fill="#41373c"/>
+<path d="M19 43h78v111H19zM109 43h78v111h-78zM199 43h78v111h-78zM289 43h78v111h-78z" fill="url(#hatch)"/>
+<g font-family="monospace" font-size="13" fill="#473333" text-anchor="middle"><text x="58" y="180">CYAN</text><text x="148" y="180">MAGENTA</text><text x="238" y="180">YELLOW</text><text x="328" y="180">KEY</text><text x="58" y="204">80%</text><text x="148" y="204">68%</text><text x="238" y="204">55%</text><text x="328" y="204">44%</text></g>
+</g>
+<g transform="translate(65 465) rotate(3 208 70)">
+<rect x="6" y="8" width="410" height="131" fill="#78554d" opacity=".19"/>
+<rect width="410" height="131" fill="#fcf0d7" stroke="#ad9277"/>
+<text x="21" y="33" fill="#493337" font-family="Georgia,serif" font-size="23">247% total</text>
+<text x="387" y="32" text-anchor="end" fill="#725048" font-family="monospace" font-size="13">CAP 280%</text>
+<rect x="21" y="54" width="366" height="39" fill="#eee0c4" stroke="#866855"/>
+<path d="M22 55h73v37H22z" fill="#4e8ca2"/><path d="M95 55h62v37H95z" fill="#a65e80"/><path d="M157 55h50v37h-50z" fill="#ddb54b"/><path d="M207 55h40v37h-40z" fill="#41373c"/>
+<path d="M277 47v54" stroke="#513039" stroke-width="2"/>
+<g fill="#6c5144" font-family="monospace" font-size="13"><text x="21" y="114">0</text><text x="387" y="114" text-anchor="end">400%</text></g>
+</g>
+<text x="54" y="655" fill="#694d47" font-family="monospace" font-size="14" letter-spacing="1.5">COVERAGE, NOT COLOUR / I-04</text>
+</svg>
