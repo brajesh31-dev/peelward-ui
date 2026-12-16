@@ -14,6 +14,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Add a control](#add-a-control)
 - [Paper Stock Folio preview and committed stock](#paper-stock-folio-preview-and-committed-stock)
 - [Signature Map sheet ordering](#signature-map-sheet-ordering)
+- [Ink Pass Order stable identities](#ink-pass-order-stable-identities)
 
 ## Repository boundaries
 
@@ -125,3 +126,7 @@ The host owns the stock list and specifies stable IDs, labels, weight, finish, a
 ## Signature Map sheet ordering
 
 A nested saddle-stitched signature uses four panels per sheet. If the requested page count is *N*, pad to *M = 4 × ceil(N / 4)* slots. For zero-based outer-to-inner sheet *i*, the left-bound front has slots *M − 2i* and *1 + 2i*; the back has *2 + 2i* and *M − 1 − 2i*. If a slot exceeds *N*, the diagram labels it blank. Right binding swaps each spread’s two columns. The math is independent of the sheet and side being inspected, which are view-only state. An applied snapshot stores page count and binding direction, not a printer setup.
+
+## Ink Pass Order stable identities
+
+Pass metadata and the sequence are separate. The host supplies literal labels and stable pass IDs. Moving a pass updates a draft array, not the committed order and not its metadata. Restore the previous array on Cancel and emit a frozen ordered array once on a changed Apply. A drag gesture is not necessary for any part of the operation, and the local sequence is not a print command.
