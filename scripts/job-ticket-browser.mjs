@@ -12,6 +12,11 @@ async function open(options){
   const page=await(await browser.newContext({...options,acceptDownloads:true})).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy job ticket install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#ticket-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/job-ticket@1.0.0');
+  }
   await page.getByRole('link',{name:'Try the job ticket',exact:true}).click();
   await page.evaluate(()=>customElements.whenDefined('pw-job-ticket'));
   const card=page.locator('pw-job-ticket');
@@ -36,7 +41,7 @@ async function confirmDownload(s,action){
 try{
   for(let i=0;;i++){try{if((await fetch(base)).ok)break;}catch(e){if(i===49)throw e;}if(i===49)throw Error('No preview server');await new Promise(r=>setTimeout(r,70));}
   browser=await chromium.launch({executablePath:process.env.PEELWARD_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   assert((await d.text()).includes('PW-042'));
   await d.button('Preview ticket').focus();
   await d.page.keyboard.press('Enter');
