@@ -6,6 +6,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 
 - [Preview the correct artifact](#preview-the-correct-artifact)
 - [Exercise Lift Register](#exercise-lift-register)
+- [Exercise Registration Dial](#exercise-registration-dial)
 - [Review actual browser evidence](#review-actual-browser-evidence)
 - [Distinguish local and hosted checks](#distinguish-local-and-hosted-checks)
 
@@ -47,3 +48,10 @@ Record engine and version, viewport, input method, reduced-motion setting, route
 ## Distinguish local and hosted checks
 
 Inspect the exact workflow revision and deployed revision marker before claiming a public route passed. Verify the actual hosted demo links and image requests independently of local build success. An offline browser run proves behavior for its local bytes, not publication, registry availability, or package integrity. Follow [Release verification](RELEASE.md) for those checks.
+
+
+## Exercise Registration Dial
+
+On a staged build, run `node scripts/registration-browser.mjs`. Change both axis values, verify the preview, and cancel. Include a valid negative and positive endpoint in the test. Updating the numeric draft should leave the committed state and emitted events unchanged. Activate Apply using a native control, then reset to zero and repeat Reset to confirm it produces no duplicate commit.
+
+Test the same confirmation using touch in a narrow viewport with reduced motion. Host-driven configuration must update state without emitting a user event. This is evidence for the specified browser and local visualization, not proof of hardware registration accuracy.
