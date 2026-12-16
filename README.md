@@ -17,6 +17,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 - [🪪 Explore Lift Register](#explore-lift-register)
 - [🎯 Explore Registration Dial](#explore-registration-dial)
 - [📐 Explore Trim Gauge](#explore-trim-gauge)
+- [🖋️ Explore Ink Limit Card](#explore-ink-limit-card)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -50,6 +51,12 @@ Registration Dial is a separate control for aligning two printed ink layers inst
 [Try Trim Gauge](https://brajesh31-dev.github.io/peelward-ui/components/trim-gauge/demo.html) · [Read its component API](components/trim-gauge/README.md)
 
 Trim Gauge inspects safe margins, rather than moving a plate or sealing a proof. Pass marked positions as percentages in a normalized artwork box. A point on the guide is included in the safe area. The visible count and marker list explain what the current preview would flag. Applying a margin updates the local judgment only: it does not physically trim artwork, modify files, or certify a design.
+
+## Explore Ink Limit Card
+
+[Try Ink Limit Card](https://brajesh31-dev.github.io/peelward-ui/components/ink-limit-card/demo.html) · [Read its component API](components/ink-limit-card/README.md)
+
+Ink Limit Card compares a sum of four integer channel percentages against a cap supplied by the host. Above the cap is information, not an automatic block or a recommendation about what a press can handle. Adjust a draft, compare the total and difference, then explicitly Apply or Cancel. The little strips illustrate the contributions to the total; they do not predict printed color.
 
 ## Use it in your project
 
