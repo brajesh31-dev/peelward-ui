@@ -13,6 +13,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 - [Review actual browser evidence](#review-actual-browser-evidence)
 - [Distinguish local and hosted checks](#distinguish-local-and-hosted-checks)
 - [Exercise Paper Stock Folio](#exercise-paper-stock-folio)
+- [Exercise Signature Map](#exercise-signature-map)
 
 ## Preview the correct artifact
 
@@ -81,3 +82,7 @@ Use `node scripts/proof-signoff-browser.mjs` against a fresh static build. Verif
 ## Exercise Paper Stock Folio
 
 Run `node scripts/paper-stock-browser.mjs` after the static build. Start on Cotton Rag; use an arrow key to preview Cloud Vellum without changing the committed ID, then cancel and verify both IDs return to Cotton Rag. Trigger an explicit apply, verify the emitted stock record is immutable, and set a new selection from the host without emitting another user event. Repeat on a narrow touch viewport under reduced motion and check for horizontal overflow.
+
+## Exercise Signature Map
+
+After building the gallery, run `node scripts/signature-map-browser.mjs`. For ten pages, assert that the first sheet front contains one blank and page one; on the back confirm page two and one blank. Verify applying right binding swaps the columns and produces one changed snapshot. Changing side or sheet must not emit a settings event. Cancel must restore applied settings. Repeat with touch and reduced motion, checking panel labels and overflow.
