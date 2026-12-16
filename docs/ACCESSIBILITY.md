@@ -14,6 +14,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Read ink coverage without seeing the bars](#read-ink-coverage-without-seeing-the-bars)
 - [Paper Stock Folio specimen selection](#paper-stock-folio-specimen-selection)
 - [Signature Map panel and blank labels](#signature-map-panel-and-blank-labels)
+- [Ink Pass Order without dragging](#ink-pass-order-without-dragging)
 
 ## Equivalent paths
 
@@ -79,3 +80,7 @@ The specimen deck is a native radio group. Tab enters the group at its checked o
 ## Signature Map panel and blank labels
 
 Use the labeled page-count field and native selectors for binding, sheet and side. The displayed diagram alone is not the map: its left and right panel labels include the page number or the word **Blank**. Inspect either side without saving. Apply or cancel edits from the separate action buttons. Reduced motion changes sides without the decorative flip, with the same textual panel order.
+
+## Ink Pass Order without dragging
+
+Use the move buttons named for each pass and direction. After moving a pass, keyboard focus stays with the same pass control, even though the row changes position. List numbers and a textual status announce the resulting sequence. The colored edges are decorative, and a reduced-motion user can make exactly the same changes without watching a row animation.
