@@ -6,6 +6,10 @@ Component release entries are added only after the public archive and GitHub Pac
 
 No changes since the verified component release.
 
+## Trim Gauge 1.0.0
+
+[Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0) and verified scoped GitHub package. Inspect normalized artwork markers against inclusive safe guides. Preview and cancel without a write; each changed Apply commits one margin value.
+
 ## Registration Dial 1.0.0
 
 [Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0) and verified scoped GitHub package. Align two proof layers by signed offsets. Preview or cancel without changing the committed state; Apply or Reset commits a distinct value once.
