@@ -1,0 +1,58 @@
+# Peelward architecture
+
+Peelward UI models a local print-proof interaction: separate a seal from its backing, indicate where it belongs, and commit placement only when the operator deliberately accepts it. A host may use the interaction in a workflow, but the control does not approve a job, authenticate an operator, or upload a proof.
+
+## Contents
+
+- [Repository boundaries](#repository-boundaries)
+- [Lift Register state model](#lift-register-state-model)
+- [Events and consumer ownership](#events-and-consumer-ownership)
+- [Add a control](#add-a-control)
+
+## Repository boundaries
+
+| Surface | Owns | Must not own |
+| --- | --- | --- |
+| Lift Register module | Native control semantics, interaction phases, local seal state, and event delivery | Authentication, remote approval, network requests, or gallery navigation |
+| Standalone demo | Sample seal identifier, proof context, and a useful demonstration of how a host interprets state | A separate reconstruction of the component behavior |
+| Gallery and artwork | Original preview materials, clearly labeled examples, and how to reach them | Component dependencies or claims that a candidate package is live |
+| Host application | Data validation, persistence, authorization, and any separately disclosed workflow actions | Inferring an accepted decision from a transient animation frame |
+| Staging and package tools | Exact source revision, file containment, and distribution checks | A mutable or shared release version for independent controls |
+
+The demo should import the actual custom element. Component modules should not pull in gallery styles or another demo. Keep illustrative downloadable assets distinct from the installable runtime; document any artwork intentionally carried by the runtime.
+
+## Lift Register state model
+
+The element registers as `<pw-lift-register>`. Its durable local fields are the seal identifier and a committed state of `available` or `placed`. Read a fresh snapshot through `.value`, or inspect `.sealId` and the read-only `.state` separately. A seal identifier is trimmed to 12 characters; empty or non-string input falls back to `P-042`. A visual phase on the stage can distinguish lifting, approaching, or returning without creating another committed state.
+
+```mermaid
+stateDiagram-v2
+  [*] --> Available
+  Available --> Available: Lift or preview without commit
+  Available --> Available: Cancel or release outside target
+  Available --> Placed: Place button or accepted drop
+  Placed --> Available: Undo placement or Reset
+```
+
+The diagram represents committed state only. In particular, a pointer lift can change the visual phase while `.value.state` remains `available`. The [testing guide](TESTING.md) separates observed phase from accepted placement and verifies that cancellation does not masquerade as a decision. Visual motion is allowed to settle after the decision; it must not own it.
+
+## Events and consumer ownership
+
+A user operation that changes committed state emits `liftregisterchange`. Resetting only a lifted preview can restore its appearance without publishing an event. The event bubbles and crosses the shadow boundary. Its frozen detail contains `sealId`, resulting `state`, `action` (`place`, `undo`, or `reset`), and `source` (`button` or `pointer`). Native key activation of a button belongs to the button path. Consumers should use the resulting state, not derive it from event timing or inspect private stage markup.
+
+```mermaid
+flowchart LR
+  I["Pointer gesture or native button"] --> D{"Accepted local operation?"}
+  D -->|"No: lift, preview, cancel"| P["Visual feedback only"]
+  D -->|"Yes: place, undo, reset"| C["Commit local state"]
+  C --> S["Visible status and snapshot"]
+  C --> E["Composed local change event"]
+  E --> H["Host decides whether to act"]
+  H --> V["Validate permissions separately if needed"]
+```
+
+Treat DOM events as UI input, not trusted instructions. Browser code can dispatch another event with the same name. Keep server authorization and job approval in a separate application layer, and never turn a sample event into an upload silently. See [Privacy](PRIVACY.md) and [Integration](INTEGRATION.md).
+
+## Add a control
+
+Start from a distinct user task. Specify the accepted value, cancellation path, and non-drag alternative before choosing motion. Use a light project-specific palette with visible text and focus in every state. Give each component its own art and example; match the visual language without reusing images as interchangeable decoration. A new component needs a real demo, documented public behavior, and a reproducible validation path before it belongs in a release.
