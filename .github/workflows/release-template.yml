@@ -1,0 +1,80 @@
+name: Release Peelward Starter Template
+on:
+  workflow_dispatch:
+    inputs:
+      verified_sha:
+        description: Exact main SHA with passing hosted gates and matching Pages
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: peelward-template-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'brajesh31-dev/peelward-ui' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      actions: read
+      issues: read
+      pull-requests: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERIFIED_SHA: ${{ inputs.verified_sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version-file: .node-version
+      - name: Verify exact source and public Pages gates
+        run: |
+          [[ "$VERIFIED_SHA" =~ ^[0-9a-f]{40}$ && "$GITHUB_SHA" == "$VERIFIED_SHA" ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$VERIFIED_SHA" ]]
+          for f in quality.yml codeql.yml security.yml pages.yml; do
+            [[ "$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$f/runs?head_sha=$VERIFIED_SHA&branch=main&per_page=5" --jq '.workflow_runs[0].conclusion')" == success ]]
+          done
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/branches?per_page=2" --jq length)" == 1 ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=1" --jq length)" == 0 ]]
+          [[ "$(curl -fsSL "https://brajesh31-dev.github.io/peelward-ui/revision.txt")" == "$VERIFIED_SHA" ]]
+      - name: Validate the template archive and publish it
+        run: |
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .is_template)" == true ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=1" --jq length)" == 0 ]]
+          for manifest in components/*/package.json; do
+            folder="${manifest%/package.json}"
+            slug="${folder#components/}"
+            [[ "$slug" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]
+            component_version="$(node -p 'require(process.argv[1]).version' "./$manifest")"
+            gh release view "$slug-v$component_version" --json isDraft,isPrerelease \
+              | jq -e '.isDraft == false and .isPrerelease == false' >/dev/null
+          done
+          version="$(node -p 'require("./package.json").version')"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="template-v$version"
+          file="peelward-ui-template-$version.zip"
+          mkdir artifacts
+          if gh release view "$tag" >/dev/null 2>&1; then
+            [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq .object.sha)" == "$VERIFIED_SHA" ]]
+            gh release download "$tag" --dir artifacts
+            (cd artifacts && sha256sum -c SHA256SUMS.txt)
+            exit 0
+          fi
+          git archive --format=zip --prefix=peelward-ui/ -o "artifacts/$file" "$VERIFIED_SHA"
+          zipinfo -1 "artifacts/$file" > "$RUNNER_TEMP/template-paths.txt"
+          node scripts/template-manifest.mjs "$RUNNER_TEMP/template-paths.txt"
+          unpacked="$(mktemp -d)"
+          unzip -q "artifacts/$file" -d "$unpacked"
+          (
+            cd "$unpacked/peelward-ui"
+            npm ci --ignore-scripts --no-audit --no-fund
+            npm test
+            node scripts/verify-doc-links.mjs
+            npm run build
+          )
+          (cd artifacts && sha256sum "$file" > SHA256SUMS.txt)
+          gh release create "$tag" "artifacts/$file" artifacts/SHA256SUMS.txt \
+            --target "$VERIFIED_SHA" --title "Peelward UI Starter Template v$version" --generate-notes
