@@ -16,6 +16,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Signature Map panel and blank labels](#signature-map-panel-and-blank-labels)
 - [Ink Pass Order without dragging](#ink-pass-order-without-dragging)
 - [Proof Flip without relying on animation](#proof-flip-without-relying-on-animation)
+- [Job Ticket preview and download](#job-ticket-preview-and-download)
 
 ## Equivalent paths
 
@@ -89,3 +90,7 @@ Use the move buttons named for each pass and direction. After moving a pass, key
 ## Proof Flip without relying on animation
 
 Choose a landmark and turn axis with native selectors. The flip button keeps the same accessible name on either face. The named status identifies the current side and coordinates, so a moving mark or a color difference isn't needed to understand the result. Under reduced motion nothing visually turns, but the labels and geometry update immediately.
+
+## Job Ticket preview and download
+
+The free-text fields and quantity spinbutton have native labels. Preview is a disclosure; opening it does not save a file. Download is a separate, named action. The status describes whether the browser was asked to download a ticket and does not claim the file was saved. Test both keyboard and touch, including an error and the reduced-motion route.
