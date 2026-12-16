@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">A two-sided proof turning around a plum hinge, with mirrored landmark marks on pale paper</title>
+<defs>
+<pattern id="grain" width="19" height="16" patternUnits="userSpaceOnUse"><path d="M2 3h1m9 6h1" stroke="#6a5549" opacity=".17"/></pattern>
+<pattern id="rule" width="10" height="19" patternUnits="userSpaceOnUse"><path d="M0 18h10" stroke="#b8a097" stroke-width=".7"/></pattern>
+</defs>
+<path d="M0 0h540v720H0z" fill="#eae0d6"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M34 34h472v651H34z" fill="none" stroke="#a59386"/>
+<g fill="#62465d" font-family="Georgia,serif"><text x="55" y="80" font-size="21" letter-spacing="4">PEELWARD</text><text x="55" y="135" font-size="44">Proof Flip</text></g>
+<path d="M55 152h430m-430 470h430" stroke="#a98b81"/>
+<path d="M72 257l177-53 235 58v299l-233-52-179 44z" fill="#73574e" opacity=".2"/>
+<path d="M61 241l183-53 235 59v301l-235-55-183 47z" fill="#f6e8d0" stroke="#a88a81" stroke-width="2"/>
+<path d="M61 241l183-53v305L61 540z" fill="#f9eed7"/>
+<path d="M244 188l235 59v301l-235-55z" fill="#ecdbce"/>
+<path d="M244 188v305" stroke="#78516f" stroke-width="5"/>
+<path d="M79 254l150-44v263L79 511zM266 216l193 47v258l-193-43z" fill="url(#rule)" stroke="#c0a297"/>
+<g fill="none" stroke="#ac786e" stroke-width="2"><path d="M98 412c31-14 50-84 79-91 17-4 22 21 45 8m53-22c28 3 34 27 57 41 22 13 46 9 78 35"/><path d="M101 425c37-15 52-66 80-73 22-5 24 13 39 9m55-32c24 3 37 24 57 36 24 13 46 16 76 38"/></g>
+<g fill="#8b584c" font-family="monospace" font-size="13" letter-spacing="1.2"><text x="89" y="284" transform="rotate(-15 89 284)">FRONT</text><text x="352" y="266" transform="rotate(14 352 266)">BACK</text></g>
+<path d="M127 430c47-40 154-51 283 13" fill="none" stroke="#835e7a" stroke-dasharray="4 4"/>
+<g fill="#edc672" stroke="#7d5973" stroke-width="2"><circle cx="127" cy="430" r="12"/><circle cx="410" cy="443" r="12"/></g>
+<g fill="#583952" text-anchor="middle" font-family="monospace" font-size="12"><text x="127" y="434">1</text><text x="410" y="447">1</text></g>
+<path d="M212 565c19 7 58 8 84-9m-12-3 13 2-5 11" fill="none" stroke="#7e5575" stroke-width="2"/>
+<text x="55" y="653" fill="#6a5262" font-family="monospace" font-size="14" letter-spacing="1.5">T-09 / MANUAL AXIS TURN</text>
+</svg>
