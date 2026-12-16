@@ -6,6 +6,10 @@ Component release entries are added only after the public archive and GitHub Pac
 
 No changes since the verified component release.
 
+## Signature Map 1.0.0
+
+[Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/signature-map-v1.0.0) and verified scoped GitHub package. Map a nested booklet to front and back panels, inspect intentional blanks and apply page count and binding direction.
+
 ## Paper Stock Folio 1.0.0
 
 [Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/paper-stock-folio-v1.0.0) and verified scoped GitHub package. Compare textured paper specimens by weight and finish, preview without writing, and explicitly commit one stable stock ID.
