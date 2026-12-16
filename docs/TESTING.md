@@ -8,6 +8,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 - [Exercise Lift Register](#exercise-lift-register)
 - [Exercise Registration Dial](#exercise-registration-dial)
 - [Exercise Trim Gauge](#exercise-trim-gauge)
+- [Exercise Ink Limit Card](#exercise-ink-limit-card)
 - [Review actual browser evidence](#review-actual-browser-evidence)
 - [Distinguish local and hosted checks](#distinguish-local-and-hosted-checks)
 
@@ -63,3 +64,10 @@ Test the same confirmation using touch in a narrow viewport with reduced motion.
 Use `node scripts/trim-gauge-browser.mjs` against a staged gallery. Compare the initial safe area with zero inset and the maximum supported inset. The artwork review should still list named markers when their status changes. Use a point on a boundary to verify the inclusive rule; do not infer crossing from an animation. Changing or canceling the slider must leave the last accepted margin unchanged.
 
 Use keyboard Apply and repeat it without further edits to verify a single change event. In the narrow touch run, tap the slider and then the Apply button separately and compare the accepted value to the prior preview. Test reduced motion and literal marker labels. The test does not trim documents and does not establish a printer's actual safe limits.
+
+
+## Exercise Ink Limit Card
+
+Serve the staged build and run `node scripts/ink-limit-browser.mjs`. Verify the four-channel sum, subtract the cap to obtain the signed difference, and confirm a changed draft does not write the applied values. Cancel should restore the last applied channels. Apply an above-cap draft intentionally and verify one event with the exact component summary. Repeat Apply and verify no duplicate event.
+
+Change the cap and channels by host assignment to exercise the equality case without a user event. Check a narrow touch viewport with reduced motion. This tests arithmetic and UI commitments, not a color profile, press limit, or physical output.
