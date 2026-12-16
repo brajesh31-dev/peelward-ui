@@ -26,8 +26,10 @@ jobs:
       - run: node scripts/trim-gauge-browser.mjs
       - run: node scripts/ink-limit-browser.mjs
       - run: node scripts/proof-signoff-browser.mjs
+      - run: node scripts/paper-stock-browser.mjs
       - run: npm pack --dry-run ./components/lift-register
       - run: npm pack --dry-run ./components/registration-dial
       - run: npm pack --dry-run ./components/trim-gauge
       - run: npm pack --dry-run ./components/ink-limit-card
       - run: npm pack --dry-run ./components/proof-signoff
+      - run: npm pack --dry-run ./components/paper-stock-folio
