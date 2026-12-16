@@ -6,6 +6,10 @@ Component release entries are added only after the public archive and GitHub Pac
 
 No changes since the verified component release.
 
+## Ink Limit Card 1.0.0
+
+[Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-limit-card-v1.0.0) and verified scoped GitHub package. Compare four CMYK coverage values against a configurable cap. Preview signed differences without a write; a changed Apply commits the four values together.
+
 ## Trim Gauge 1.0.0
 
 [Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0) and verified scoped GitHub package. Inspect normalized artwork markers against inclusive safe guides. Preview and cancel without a write; each changed Apply commits one margin value.
