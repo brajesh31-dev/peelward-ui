@@ -112,6 +112,13 @@
             <a href="./components/trim-gauge/README.md">API guide</a>
             <a href="./components/trim-gauge/index.js" download="trim-gauge.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Trim Gauge GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="trim-install" tabindex="0">npm install @brajesh31-dev/trim-gauge@1.0.0</code>
+            <button type="button" id="copy-trim-install" hidden>Copy trim gauge install command</button>
+            <p id="trim-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0">Trim Gauge release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -142,7 +149,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration']){
+for(const name of ['lift','registration','trim']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
