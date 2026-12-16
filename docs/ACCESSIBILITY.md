@@ -4,6 +4,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 
 ## Contents
 
+- [Proof Signoff keyboard review](#proof-signoff-keyboard-review)
 - [Equivalent paths](#equivalent-paths)
 - [Focus and status](#focus-and-status)
 - [Reduced motion and legibility](#reduced-motion-and-legibility)
@@ -64,3 +65,7 @@ Use the native Safe margin slider with arrows, Home, and End, then compare the p
 Each native field has a full channel name and an exact integer value. The outcome uses a visible total and text for below, at, or above the configured cap. A colored bar alone does not communicate whether the target is exceeded, and the chosen illustrative inks do not imply a predicted print color.
 
 Use the fields with the keyboard and verify that updating the draft does not silently commit it. Both Apply and Cancel remain readable with reduced motion. On a narrow viewport, check that each signed result and field name stays legible without horizontal scrolling.
+
+## Proof Signoff keyboard review
+
+Each checkpoint uses a native checkbox. Tab between controls and use Space to toggle the focused item. The component shows which checkpoints are required and updates a textual progress summary. The named status reports whether a draft is ready or saved, so state does not rely on ink color. The separate signoff action is deliberate. Reduced-motion users get the same controls and state without the staged reveal.
