@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/registration-dial",
+  "version": "1.0.0",
+  "description": "Preview and apply two-axis offset on a local print-registration plate.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/peelward-ui.git",
+    "directory": "components/registration-dial"
+  },
+  "homepage": "https://brajesh31-dev.github.io/peelward-ui/components/registration-dial/demo.html",
+  "keywords": [
+    "web-components",
+    "print-proof",
+    "registration",
+    "alignment",
+    "peelward-ui"
+  ]
+}
