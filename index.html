@@ -268,6 +268,13 @@
             <a href="./components/proof-flip/README.md">API guide</a>
             <a href="./components/proof-flip/index.js" download="proof-flip.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Proof Flip GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="flip-install" tabindex="0">npm install @brajesh31-dev/proof-flip@1.0.0</code>
+            <button type="button" id="copy-flip-install" hidden>Copy proof flip install command</button>
+            <p id="flip-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-flip-v1.0.0">Proof Flip release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -298,7 +305,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration','trim','ink','proof','stock','signature','passes']){
+for(const name of ['lift','registration','trim','ink','proof','stock','signature','passes','flip']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
