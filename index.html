@@ -164,6 +164,13 @@
             <a href="./components/proof-signoff/README.md">API guide</a>
             <a href="./components/proof-signoff/index.js" download="proof-signoff.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Proof Signoff GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="proof-install" tabindex="0">npm install @brajesh31-dev/proof-signoff@1.0.0</code>
+            <button type="button" id="copy-proof-install" hidden>Copy proof signoff install command</button>
+            <p id="proof-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-signoff-v1.0.0">Proof Signoff release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -194,7 +201,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration','trim','ink']){
+for(const name of ['lift','registration','trim','ink','proof']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
