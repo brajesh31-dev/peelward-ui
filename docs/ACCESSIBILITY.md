@@ -12,6 +12,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Align by numbers instead of dragging](#align-by-numbers-instead-of-dragging)
 - [Read trim risks without color](#read-trim-risks-without-color)
 - [Read ink coverage without seeing the bars](#read-ink-coverage-without-seeing-the-bars)
+- [Paper Stock Folio specimen selection](#paper-stock-folio-specimen-selection)
 
 ## Equivalent paths
 
@@ -69,3 +70,7 @@ Use the fields with the keyboard and verify that updating the draft does not sil
 ## Proof Signoff keyboard review
 
 Each checkpoint uses a native checkbox. Tab between controls and use Space to toggle the focused item. The component shows which checkpoints are required and updates a textual progress summary. The named status reports whether a draft is ready or saved, so state does not rely on ink color. The separate signoff action is deliberate. Reduced-motion users get the same controls and state without the staged reveal.
+
+## Paper Stock Folio specimen selection
+
+The specimen deck is a native radio group. Tab enters the group at its checked option; the arrow keys move among the choices. Check the user-visible paper name, weight and finish to distinguish stocks without relying on the artwork. The selected radio previews a specimen but does not commit it. Follow with **Apply stock** to save it or **Cancel preview** to restore the radio and readout. At reduced motion, the preview still changes immediately; the paper flourish is not needed to understand the result.
