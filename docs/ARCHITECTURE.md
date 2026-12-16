@@ -12,6 +12,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Trim Gauge marker classification](#trim-gauge-marker-classification)
 - [Ink Limit Card arithmetic and state](#ink-limit-card-arithmetic-and-state)
 - [Add a control](#add-a-control)
+- [Paper Stock Folio preview and committed stock](#paper-stock-folio-preview-and-committed-stock)
 
 ## Repository boundaries
 
@@ -115,3 +116,7 @@ Keep the numerical summary and the applied snapshot separate. An above-cap previ
 ## Proof Signoff draft and snapshot
 
 The host supplies checkpoint IDs and labels with required flags. The element stores current checked IDs and derives missing required IDs without touching committed state. The signoff action copies an immutable snapshot once the required entries are checked. Cancel restores the last committed selection; reset clears the review and announces a reset only when committed state existed. This is local UI state, not a durable approval or identity record.
+
+## Paper Stock Folio preview and committed stock
+
+The host owns the stock list and specifies stable IDs, labels, weight, finish, and optional presentation fields. The component stores two IDs: the committed selection and the specimen being inspected. The radio group and material preview derive from the latter. Host updates establish current state without simulating a user event. Only a changed **Apply stock** emits a frozen snapshot. Cancel returns to the committed specimen without writing. The skin textures are decorative; serialized choices should use stock IDs, never measured colors inferred from artwork.
