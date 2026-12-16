@@ -8,6 +8,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Focus and status](#focus-and-status)
 - [Reduced motion and legibility](#reduced-motion-and-legibility)
 - [Verify on the actual page](#verify-on-the-actual-page)
+- [Align by numbers instead of dragging](#align-by-numbers-instead-of-dragging)
 
 ## Equivalent paths
 
@@ -40,3 +41,10 @@ Test with `prefers-reduced-motion` enabled and disabled. Decorative peeling or s
 4. Use a named screen reader/browser combination to check names, order, and announcement timing. Record what was actually evaluated.
 
 Automated roles, focus, and event checks are useful evidence; they are not a screen-reader or cross-engine certification. Pair this guide with [Testing](TESTING.md) and record which evidence is still missing.
+
+
+## Align by numbers instead of dragging
+
+Registration Dial names the horizontal and vertical numeric fields separately, with signed values and a known integer step. The preview must be understandable without distinguishing cobalt from coral. Read the draft state and committed state separately, and provide named Apply, Cancel preview, and Reset to zero controls rather than forcing a drag or a timed gesture.
+
+Set an offset, cancel it, and check that the committed result did not change. Set a different offset and apply it with Enter or a tap. The accepted status should remain readable when motion is reduced or disabled.
