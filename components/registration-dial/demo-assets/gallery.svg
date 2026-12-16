@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="t">
+<title id="t">A cobalt and coral print-registration plate on cream drafting paper, with shifted overprint and fine crosshair marks</title>
+<defs><pattern id="graph" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 0h18M0 0v18" stroke="#bfa982" stroke-width=".6" opacity=".55"/></pattern><pattern id="fleck" width="19" height="13" patternUnits="userSpaceOnUse"><path d="M1 8h1m9-5h1" stroke="#997b62" opacity=".18"/></pattern></defs>
+<path fill="#ede1c7" d="M0 0h540v720H0z"/><path fill="url(#fleck)" d="M0 0h540v720H0z"/>
+<path d="M32 34h476v652H32z" fill="none" stroke="#a89676"/>
+<g fill="#294a73" font-family="Georgia,serif"><text x="54" y="77" font-size="21" letter-spacing="4">PEELWARD</text><text x="54" y="130" font-size="39">Registration Dial</text></g>
+<path d="M54 151h430m-430 471h430" stroke="#978668"/>
+<g transform="translate(72 184) rotate(-4 199 201)">
+<rect x="6" y="9" width="401" height="387" fill="#786447" opacity=".2"/>
+<rect width="401" height="387" fill="#f8efd7" stroke="#ad9c79"/>
+<rect x="15" y="16" width="371" height="353" fill="url(#graph)" stroke="#d7c49f"/>
+<path d="M31 194h339M201 26v334" stroke="#a19b9c" stroke-dasharray="4 6"/>
+<g fill="none" stroke="#315784"><path d="M31 45h26m-13-13v26m299-13h26m-13-13v26M31 341h26m-13-13v26m299-13h26m-13-13v26"/><circle cx="44" cy="45" r="7"/><circle cx="356" cy="45" r="7"/><circle cx="44" cy="341" r="7"/><circle cx="356" cy="341" r="7"/></g>
+<g font-family="monospace" font-size="12" letter-spacing="1.1"><text x="74" y="48" fill="#2c537d">R-07 / COBALT MASTER</text><text x="72" y="345" fill="#873e35">CORAL IMPRESSION</text></g>
+<g fill="none" stroke="#2c527b" stroke-width="2.7"><rect x="114" y="126" width="174" height="135"/><circle cx="201" cy="193" r="41"/><path d="M169 193h64m-32-32v64m-68-62v-17h16m104 0h16v17m-136 61v17h16m104 0h16v-17"/></g>
+<g transform="translate(-19 15)" fill="none" stroke="#ad5b4a" stroke-width="2.7"><rect x="114" y="126" width="174" height="135"/><circle cx="201" cy="193" r="41"/><path d="M169 193h64m-32-32v64m-68-62v-17h16m104 0h16v17m-136 61v17h16m104 0h16v-17"/></g>
+<circle cx="182" cy="208" r="9" fill="#bc7458" fill-opacity=".28" stroke="#ad5b4a"/>
+</g>
+<g font-family="monospace" font-size="14" letter-spacing="1"><text x="55" y="653" fill="#315784">PLATE R-07 / OFFSET</text><text x="482" y="653" text-anchor="end" fill="#873e35">X −6 · Y +4</text></g>
+</svg>
