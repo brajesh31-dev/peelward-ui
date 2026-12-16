@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/paper-stock-folio",
+  "version": "1.0.0",
+  "description": "Preview and commit a paper stock selection in a tactile specimen folio.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/peelward-ui.git",
+    "directory": "components/paper-stock-folio"
+  },
+  "homepage": "https://brajesh31-dev.github.io/peelward-ui/components/paper-stock-folio/demo.html",
+  "keywords": [
+    "web-components",
+    "print-proof",
+    "paper-stock",
+    "specimen",
+    "peelward-ui"
+  ]
+}
