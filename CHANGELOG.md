@@ -6,6 +6,10 @@ Component release entries are added only after the public archive and GitHub Pac
 
 No changes since the verified component release.
 
+## Proof Flip 1.0.0
+
+[Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-flip-v1.0.0) and verified scoped GitHub package. Inspect named proof landmarks from either side with two hinge axes, keyboard and touch support, and reduced-motion parity.
+
 ## Ink Pass Order 1.0.0
 
 [Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-pass-order-v1.0.0) and verified scoped GitHub package. Reorder named ink passes with focus-safe native controls, preview the sequence, and explicitly apply an immutable list of IDs.
