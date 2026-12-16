@@ -6,6 +6,10 @@ Component release entries are added only after the public archive and GitHub Pac
 
 No changes since the verified component release.
 
+## Job Ticket 1.0.0
+
+[Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/job-ticket-v1.0.0) and verified scoped GitHub package. Validate the print-job fields, preview the local receipt and download the exact plain-text snapshot without a network request.
+
 ## Proof Flip 1.0.0
 
 [Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-flip-v1.0.0) and verified scoped GitHub package. Inspect named proof landmarks from either side with two hinge axes, keyboard and touch support, and reduced-motion parity.
