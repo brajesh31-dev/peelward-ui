@@ -23,6 +23,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 - [📖 Explore Signature Map](#explore-signature-map)
 - [🗃️ Explore Ink Pass Order](#explore-ink-pass-order)
 - [🔄 Explore Proof Flip](#explore-proof-flip)
+- [🧾 Explore Job Ticket](#explore-job-ticket)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -92,6 +93,12 @@ Ink Pass Order charts the intended order of a set of named passes. Move a pass u
 [Try Proof Flip](https://brajesh31-dev.github.io/peelward-ui/components/proof-flip/demo.html) · [Read its component API](components/proof-flip/README.md)
 
 Proof Flip compares both sides of the same composed sheet. Choose a landmark and turn around the vertical or horizontal axis. The panel labels and numeric coordinates explain the reflection without making the turning animation essential. This is a geometric comparison, not a prediction of a printer's duplex feed or output.
+
+## Explore Job Ticket
+
+[Try Job Ticket](https://brajesh31-dev.github.io/peelward-ui/components/job-ticket/demo.html) · [Read its component API](components/job-ticket/README.md)
+
+Job Ticket gathers four fields into one local handoff slip. Preview the current valid ticket without writing it, or download the same contents as plain text. No job is submitted, and nothing is uploaded or stored by the element. A production application can listen for the download request without treating it as an order, approval, or proof that a browser saved the file.
 
 ## Use it in your project
 
