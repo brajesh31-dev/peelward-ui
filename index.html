@@ -86,6 +86,13 @@
             <a href="./components/registration-dial/README.md">API guide</a>
             <a href="./components/registration-dial/index.js" download="registration-dial.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Registration Dial GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="registration-install" tabindex="0">npm install @brajesh31-dev/registration-dial@1.0.0</code>
+            <button type="button" id="copy-registration-install" hidden>Copy registration install command</button>
+            <p id="registration-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0">Registration release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -116,12 +123,14 @@
   </footer>
 </div>
 <script type="module">
-const button=document.querySelector('#copy-lift-install'), line=document.querySelector('#lift-install'), status=document.querySelector('#lift-install-status');
+for(const name of ['lift','registration']){
+const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
   try {await navigator.clipboard.writeText(line.textContent);status.textContent='Install command copied.';}
   catch {const range=document.createRange();range.selectNodeContents(line);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);line.focus();status.textContent='Install command selected. Use your device’s Copy command.';}
 });
+}
 </script>
 </body>
 </html>
