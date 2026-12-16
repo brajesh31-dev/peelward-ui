@@ -60,6 +60,13 @@
             <a href="./components/lift-register/README.md">API guide</a>
             <a href="./components/lift-register/index.js" download="lift-register.js">Download JS <svg class="link-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" width="14" height="14"><path d="M8 3v10m-4-4 4 4 4-4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
+          <div class="package-install" aria-label="Lift Register GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="lift-install" tabindex="0">npm install @brajesh31-dev/lift-register@1.0.0</code>
+            <button type="button" id="copy-lift-install" hidden>Copy install command</button>
+            <p id="lift-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/lift-register-v1.0.0">Release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -78,7 +85,7 @@
       <section>
         <p class="kicker">03 / TAKE IT WITH YOU</p>
         <h2>Start with the module.</h2>
-        <p>The demo and standalone JS are separate from a versioned package. Package and release links are added only after publication and verification.</p>
+        <p>Use the standalone JavaScript file for a simple integration, the verified GitHub package for a pinned install, or the checksummed release archive for a local copy.</p>
       </section>
     </section>
   </main>
@@ -89,5 +96,13 @@
     <nav aria-label="Project resources"><a href="./README.md">Documentation</a><a href="./LICENSE">MIT License</a></nav>
   </footer>
 </div>
+<script type="module">
+const button=document.querySelector('#copy-lift-install'), line=document.querySelector('#lift-install'), status=document.querySelector('#lift-install-status');
+button.hidden=false;
+button.addEventListener('click',async()=>{
+  try {await navigator.clipboard.writeText(line.textContent);status.textContent='Install command copied.';}
+  catch {const range=document.createRange();range.selectNodeContents(line);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);line.focus();status.textContent='Install command selected. Use your device’s Copy command.';}
+});
+</script>
 </body>
 </html>
