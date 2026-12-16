@@ -16,6 +16,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 - [Exercise Signature Map](#exercise-signature-map)
 - [Exercise Ink Pass Order](#exercise-ink-pass-order)
 - [Exercise Proof Flip](#exercise-proof-flip)
+- [Exercise Job Ticket](#exercise-job-ticket)
 
 ## Preview the correct artifact
 
@@ -96,3 +97,7 @@ Run `node scripts/ink-pass-browser.mjs` against the built gallery. Move a named 
 ## Exercise Proof Flip
 
 After the static build, run `node scripts/proof-flip-browser.mjs`. The default caption starts at 24%, 72%. Flip around the vertical axis and verify 76%, 72%; then choose the horizontal axis to verify 24%, 28% on the back. Verify the named button remains focused, events include immutable snapshots, and the same result can be reached by touch at 390px with reduced motion.
+
+## Exercise Job Ticket
+
+Run `node scripts/job-ticket-browser.mjs` after building. Check that opening the disclosure leaves the download count unchanged. Trigger a real download, read its bytes, compare them with the visible ticket snapshot, and verify the frozen event. Make the copies field invalid, confirm the button cannot request a download, and check 390px touch in reduced motion.
