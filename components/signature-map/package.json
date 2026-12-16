@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/signature-map",
+  "version": "1.0.0",
+  "description": "Inspect one saddle-stitch signature with correct front/back page pairing, optional right binding, and blank padding.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/peelward-ui.git",
+    "directory": "components/signature-map"
+  },
+  "homepage": "https://brajesh31-dev.github.io/peelward-ui/components/signature-map/demo.html",
+  "keywords": [
+    "web-components",
+    "print-proof",
+    "booklet",
+    "imposition",
+    "peelward-ui"
+  ]
+}
