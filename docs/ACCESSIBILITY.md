@@ -15,6 +15,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Paper Stock Folio specimen selection](#paper-stock-folio-specimen-selection)
 - [Signature Map panel and blank labels](#signature-map-panel-and-blank-labels)
 - [Ink Pass Order without dragging](#ink-pass-order-without-dragging)
+- [Proof Flip without relying on animation](#proof-flip-without-relying-on-animation)
 
 ## Equivalent paths
 
@@ -84,3 +85,7 @@ Use the labeled page-count field and native selectors for binding, sheet and sid
 ## Ink Pass Order without dragging
 
 Use the move buttons named for each pass and direction. After moving a pass, keyboard focus stays with the same pass control, even though the row changes position. List numbers and a textual status announce the resulting sequence. The colored edges are decorative, and a reduced-motion user can make exactly the same changes without watching a row animation.
+
+## Proof Flip without relying on animation
+
+Choose a landmark and turn axis with native selectors. The flip button keeps the same accessible name on either face. The named status identifies the current side and coordinates, so a moving mark or a color difference isn't needed to understand the result. Under reduced motion nothing visually turns, but the labels and geometry update immediately.
