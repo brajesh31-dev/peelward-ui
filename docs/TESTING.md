@@ -1,0 +1,49 @@
+# Test Peelward
+
+The standalone Lift Register demo is the working fixture. Test it with real controls and a separate host readout. A passing screenshot or a selected CSS phase is not enough to demonstrate a committed seal placement.
+
+## Contents
+
+- [Preview the correct artifact](#preview-the-correct-artifact)
+- [Exercise Lift Register](#exercise-lift-register)
+- [Review actual browser evidence](#review-actual-browser-evidence)
+- [Distinguish local and hosted checks](#distinguish-local-and-hosted-checks)
+
+## Preview the correct artifact
+
+Use the Node version pinned by the checkout. Run `npm run serve` from the repository root and open the loopback URL printed by the server. Follow the gallery link to the independent demo, or open [the component demo](../components/lift-register/demo.html) from the loopback server. This previews checked-in assets without a hosted service. If development dependencies or the installed browser are unavailable offline, preview and test the keyboard flow manually first. Do not use a `file:` URL to diagnose an ES module failure.
+
+With the locked development tools and browser already installed:
+
+```sh
+npm test
+npm run build
+npm run test:browser
+node scripts/verify-doc-links.mjs
+```
+
+Use `npm run serve -- dist` to open the build output, not the source tree, when confirming all staged paths and media requests. Preparation and test execution are different: record the actual commands and their outcomes.
+
+## Exercise Lift Register
+
+| Scenario | Inputs | Result to assert |
+| --- | --- | --- |
+| Initial/register | Open the demo and read the seal. | The visible example and `.value` identify the expected seal and committed state; there are no load errors. |
+| Lift only | Activate **Lift seal**. | Visual phase may differ from idle. Committed state still reads `available`; no placement event. |
+| Intentional place | Complete an accepted drop, then repeat the task with native **Place seal** from the available state. | Exactly one accepted event per placement; state is `placed` with the expected seal identity, action, and input source. |
+| Rejected drop | Lift and release outside the valid placement zone. | The proof remains available; no event falsely reports placement. |
+| Interrupted pointer | Interrupt a supported pointer sequence and try interacting again. | No stranded preview and no accepted event from the interrupted action. |
+| Undo and reset | From distinct placed states, exercise **Undo placement** and **Reset**. Try Reset after lifting but before placing. | Committed resets and undos restore available state and report the actual action. Resetting just the lifted preview does not publish a state change. |
+| Event contract | Listen outside the component and inspect accepted details. | Event bubbles and crosses the shadow boundary. Detail exposes only `sealId`, `state`, `action`, and `source` and is frozen. |
+| Keyboard and narrow touch | Tab through native controls, operate them, and repeat at narrow width with emulated or physical touch. | Focus stays usable, instructions wrap, and no drag-only action is required. |
+| Reduced motion | Repeat deliberate placement and undo with the preference enabled. | Same accepted state and event sequence, without requiring the effect to complete. |
+
+Use the action available in each state rather than directly mutating class names. In browser tests, assert committed state and event counts separately from a visual phase. Prefer waiting on meaningful state to adding sleeps for a transition. If an action intentionally does nothing, capture the absence of a change rather than interpreting a visually settled animation as an event.
+
+## Review actual browser evidence
+
+Record engine and version, viewport, input method, reduced-motion setting, route, and source revision. Test a desktop layout and a 390 px-wide layout. Note whether touch was emulated or physical. The automated runner's engine is not evidence for other engines, device latency, or compatibility with a specific screen reader. Consult [Accessibility](ACCESSIBILITY.md) for the manual review.
+
+## Distinguish local and hosted checks
+
+Inspect the exact workflow revision and deployed revision marker before claiming a public route passed. Verify the actual hosted demo links and image requests independently of local build success. An offline browser run proves behavior for its local bytes, not publication, registry availability, or package integrity. Follow [Release verification](RELEASE.md) for those checks.
