@@ -63,6 +63,7 @@ Embed only the controls the screen needs. Each module registers one unique eleme
 | Inspect artwork markers against a guide | `<pw-trim-gauge>` | `.markers` with normalized coordinates; `.margin` | Apply the margin |
 | Check total CMYK coverage | `<pw-ink-limit-card>` | `.channels` and `.cap` | Apply the four channels together |
 | Review several proof requirements | `<pw-proof-signoff>` | `.checkpoints` and optional initial `.checked` | Sign off or reset the local review |
+| Plan pages on folded sheets | `<pw-signature-map>` | `.settings` with page count and binding direction | Apply the print layout settings |
 | Choose a paper through visual specimens | `<pw-paper-stock-folio>` | `.stocks` and optional `.selectedId` | Apply the chosen specimen |
 
 Prefer the control that matches the decision you want to capture. A preview exists to support judgment: it isn't a saved value. Keep accessible labels and explanatory text visible when you remove the example framing.
@@ -104,6 +105,7 @@ Keep the source of record in the host application if there is one. Provide an in
 | Trim Gauge | `.previewMargin` | `.value.margin` | `trimgaugechange` |
 | Ink Limit Card | `.preview`, `.summary` | `.value` | `inklimitcardchange` |
 | Proof Signoff | `.preview` | `.value` (null before a saved review) | `proofsignoffchange` |
+| Signature Map | `.preview`, `.panels` | `.value` | `signaturemapchange` |
 | Paper Stock Folio | `.preview`, `.previewId` | `.value`, `.selectedId` | `paperstockfoliochange` |
 
 Do not poll the preview or treat focus, checking a box, or a pointer move as confirmation. The event payload is intended to be read, not mutated. Use stable IDs in domain records; labels are for people and can change between languages. Separate CSS themes and illustrations from stored state. A swatch tint is representative artwork, not a color profile.
