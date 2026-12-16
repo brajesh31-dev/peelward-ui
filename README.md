@@ -1,2 +1,146 @@
-# peelward-ui
-Print-room Web Components for tactile proofing and deliberate handoffs.
+<div align="center">
+
+# Peelward UI
+
+**Print-room interactions for browser interfaces.** Lift a seal, align it with a proof, and commit an action that has a clear beginning, a defined destination, and a way back.
+
+[**Try the lift register ↗**](https://brajesh31-dev.github.io/peelward-ui/components/lift-register/demo.html) · [Browse the gallery](https://brajesh31-dev.github.io/peelward-ui/) · [Read the component API](components/lift-register/README.md)
+
+<img src="art/peelward-cover.svg" width="900" alt="Lavender inspection seal set against a warm paper register and clay-toned press board">
+
+</div>
+
+Peelward is a small collection of browser-native Web Components. Its first study, **Lift Register**, practices a noncritical editorial handoff: the inspector transfers one seal from a release liner to a matching proof. The interaction is tactile, but marking a proof never depends on dragging. Buttons perform the same transfer.
+
+## Contents
+
+- [🪪 Explore Lift Register](#explore-lift-register)
+- [📦 Use it in your project](#use-it-in-your-project)
+- [⌨️ Input and accessibility](#input-and-accessibility)
+- [🧭 Architecture](#architecture)
+- [🔍 Verify the interaction](#verify-the-interaction)
+- [📚 Documentation and support](#documentation-and-support)
+- [⚖️ License and artwork](#license-and-artwork)
+
+## Explore Lift Register
+
+<img src="art/lift-register-plate.svg" width="650" alt="Settled Lift Register study: empty liner at left, lavender inspection seal placed inside matching proof marks at right">
+
+**Fixture:** P-042, one paper proof and its matching matte-film seal. A successful transfer leaves the liner empty and records the seal as placed inside the proof register. An incomplete transfer leaves the prior committed state intact. Use Undo or Reset to practice the other path.
+
+| Need | Method | What it leaves behind |
+| --- | --- | --- |
+| Learn the gesture | [Try the live demo](https://brajesh31-dev.github.io/peelward-ui/components/lift-register/demo.html) | A local demonstration of seal placement. |
+| Build a similar proofing step | [Read the Lift Register API](components/lift-register/README.md) | A component value an application can listen to, label, or store. |
+| Review the implementation | [Open the source module](components/lift-register/index.js) | One custom element with a demo outside its package runtime. |
+| Record a formal approval | Use your existing authenticated workflow, not this demo. | A production record must come from your app, with the appropriate identity and audit policy. |
+
+Use a regular button for routine or frequent confirmations. Use a persistent task list if the user needs to see many outstanding approvals. The register makes sense when the transfer itself helps explain which item is being checked.
+
+## Use it in your project
+
+| Route | Status | Use |
+| --- | --- | --- |
+| Browser module | Available from the source tree; the gallery offers a standalone JavaScript download. | Copy `components/lift-register/index.js` as `lift-register.js`, then serve it alongside your page. |
+| GitHub Pages | The gallery and demo links use the canonical project URLs above. | Use them for interactive examples, not as proof that a package is released. |
+| GitHub Packages and versioned archives | Separate publication channels; this README does not advertise an unverified version. | Use package commands or archive links only once the gallery lists a verified release. |
+
+### A minimal integration
+
+Load the module once and give the seal a stable application-facing identifier. Serve the page over HTTP rather than opening the HTML as a local file.
+
+```html
+<figure>
+  <pw-lift-register id="proof-register"></pw-lift-register>
+  <figcaption>Inspection sheet P-042 · editorial proof</figcaption>
+</figure>
+
+<script type="module">
+  import "./lift-register.js";
+
+  const register = document.querySelector("#proof-register");
+  register.sealId = "P-042";
+
+  register.addEventListener("liftregisterchange", ({ detail }) => {
+    const { sealId, state, action, source } = detail;
+    console.log(sealId, state, action, source);
+    // Persist or undo the actual approval in your own application, if needed.
+  });
+</script>
+```
+
+| API | Meaning |
+| --- | --- |
+| `sealId` | Seal identifier; defaults to `P-042`. |
+| `state` | Committed state: `available` or `placed`. A preview does not become a new public state. |
+| `value` | The committed pair, `{ sealId, state }`. |
+| `liftregisterchange` | Emits the committed change as `{ sealId, state, action, source }`. |
+| `action` | `place`, `undo`, or `reset`. |
+| `source` | `pointer` for a direct transfer; `button` for the native control path. |
+
+See the [integration guide](docs/INTEGRATION.md) for host application boundaries. The module is presentation and local interaction state, not authorization. A backend or host application must decide what this seal means and whether a state change should persist.
+
+## Input and accessibility
+
+| Input or preference | Equivalent action |
+| --- | --- |
+| Mouse or touch | Lift the seal from the liner and move it to the proof. Release over the target to place it; a missed or cancelled transfer does not approve the proof. |
+| Keyboard or switch | Reach the native Lift and Place buttons by focus and activate them without dragging. Use Undo or Reset to return the seal. |
+| Reduced motion | Use the same inputs and read the same committed state without relying on the peel, travel, or settlement animation. |
+| Color or contrast changes | Identify the liner and the checked proof by labels and state, not by the lavender film or ochre mark alone. |
+
+Keep the controls reachable in the page’s reading order. Do not hide them behind artwork or make the current state apparent only after an animation plays. In a real application, make text naming the proof available outside the register as well.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    P["Pointer lift and move"] --> V["Provisional seal pose"]
+    B["Lift or Place control"] --> C{"Commit a transfer?"}
+    V --> C
+    C -->|"Valid placement"| S["Committed state: placed"]
+    C -->|"Miss or cancellation"| A["Keep the last committed state"]
+    U["Undo or Reset control"] --> R["Committed state: available"]
+    S --> E["liftregisterchange"]
+    R --> E
+    E --> H["Host application integration"]
+```
+
+- **Runtime**: [one browser module](components/lift-register/index.js) owns the register and its provisional and committed state.
+- **Fixture**: [the separate demo document](components/lift-register/demo.html) demonstrates P-042, with no need to import the gallery into your app.
+- **Gallery and artwork**: [the gallery document](index.html), [its stylesheet](studio.css), and [the original cover](art/peelward-cover.svg) are publishing surfaces, not runtime dependencies.
+
+## Verify the interaction
+
+| Scenario | What to observe |
+| --- | --- |
+| Place the seal on its matching proof | One committed `place` is reported and the state becomes `placed`. |
+| Miss the destination or cancel mid-gesture | The committed state is unchanged. No placement event is reported. |
+| Lift and Place without a pointer | Button-based placement reaches the same state, with `source: "button"`. |
+| Undo, then place again | Undo returns the seal to `available`; a subsequent valid transfer still works. |
+| Enable reduced motion or narrow the viewport | The labels and native action path remain available. |
+
+The live gallery, repository source, and distributable artifact are distinct. Before calling a release verified, check the exact source revision, the hosted demo, the downloadable artifact and its checksum, and an install in a clean consumer project.
+
+## Documentation and support
+
+| Need | Start here |
+| --- | --- |
+| Component-specific attributes and events | [Lift Register API guide](components/lift-register/README.md) |
+| See the fixture in action | [Lift Register demo](components/lift-register/demo.html) |
+| Compare the illustrated states | [Settled P-042 plate](art/lift-register-plate.svg) |
+| Read the interaction model | [Architecture](docs/ARCHITECTURE.md) · [Integration](docs/INTEGRATION.md) |
+| Review keyboard, motion, and paint behavior | [Accessibility](docs/ACCESSIBILITY.md) · [Performance](docs/PERFORMANCE.md) |
+| Supported input and browser evidence | [Browser support](docs/BROWSER_SUPPORT.md) |
+| Reproduce a failure | [Testing guide](docs/TESTING.md) · [Project issues](https://github.com/brajesh31-dev/peelward-ui/issues) |
+| Review data handling and report security concerns | [Privacy](docs/PRIVACY.md) · [Security policy](SECURITY.md) |
+| Ship a package or start from the source | [Release guide](docs/RELEASE.md) · [Template guide](TEMPLATE.md) |
+| Contribute, ask a question, or find the maintainers | [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Maintainers](MAINTAINERS.md) |
+
+When reporting a problem, include the demo URL or source revision, viewport, browser, input method, reduced-motion preference, and the shortest sequence that reproduces it. Label a visual mismatch separately from a wrong committed state or event.
+
+## License and artwork
+
+Original Peelward UI code is distributed under the [MIT License](LICENSE). Covers and proof plates in this repository were created for Peelward UI. The folio graphics illustrate the demo and are not needed when a consumer imports the component module.
+
+Made by [Brajesh Kumar](https://github.com/brajesh31-dev) · `brajesh31` / `brajesh31-dev`
