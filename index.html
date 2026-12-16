@@ -242,6 +242,13 @@
             <a href="./components/ink-pass-order/README.md">API guide</a>
             <a href="./components/ink-pass-order/index.js" download="ink-pass-order.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Ink Pass Order GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="passes-install" tabindex="0">npm install @brajesh31-dev/ink-pass-order@1.0.0</code>
+            <button type="button" id="copy-passes-install" hidden>Copy ink pass order install command</button>
+            <p id="passes-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-pass-order-v1.0.0">Ink Pass Order release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -272,7 +279,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration','trim','ink','proof','stock','signature']){
+for(const name of ['lift','registration','trim','ink','proof','stock','signature','passes']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
