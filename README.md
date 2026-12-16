@@ -22,6 +22,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 - [📄 Explore Paper Stock Folio](#explore-paper-stock-folio)
 - [📖 Explore Signature Map](#explore-signature-map)
 - [🗃️ Explore Ink Pass Order](#explore-ink-pass-order)
+- [🔄 Explore Proof Flip](#explore-proof-flip)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -85,6 +86,12 @@ Signature Map lays out one nested, saddle-stitched booklet, padding the page cou
 [Try Ink Pass Order](https://brajesh31-dev.github.io/peelward-ui/components/ink-pass-order/demo.html) · [Read its component API](components/ink-pass-order/README.md)
 
 Ink Pass Order charts the intended order of a set of named passes. Move a pass up or down through the list and see its neighboring layers change. Once the sequence looks right, **Apply order** saves the ordered IDs locally. It does not schedule a machine or recommend a production ink order.
+
+## Explore Proof Flip
+
+[Try Proof Flip](https://brajesh31-dev.github.io/peelward-ui/components/proof-flip/demo.html) · [Read its component API](components/proof-flip/README.md)
+
+Proof Flip compares both sides of the same composed sheet. Choose a landmark and turn around the vertical or horizontal axis. The panel labels and numeric coordinates explain the reflection without making the turning animation essential. This is a geometric comparison, not a prediction of a printer's duplex feed or output.
 
 ## Use it in your project
 
