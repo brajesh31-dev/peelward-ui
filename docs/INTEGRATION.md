@@ -66,6 +66,7 @@ Embed only the controls the screen needs. Each module registers one unique eleme
 | Plan pages on folded sheets | `<pw-signature-map>` | `.settings` with page count and binding direction | Apply the print layout settings |
 | Sequence named ink passes | `<pw-ink-pass-order>` | `.passes` metadata and applied `.order` | Apply the reordered pass IDs |
 | Inspect a landmark from both proof faces | `<pw-proof-flip>` | `.landmarks`, `.axis`, `.side`, and `.selectedId` | View change only; host decides what to persist |
+| Create a local print job handoff | `<pw-job-ticket>` | `.ticket` with ID, title, copies and stock | Download current valid text |
 | Choose a paper through visual specimens | `<pw-paper-stock-folio>` | `.stocks` and optional `.selectedId` | Apply the chosen specimen |
 
 Prefer the control that matches the decision you want to capture. A preview exists to support judgment: it isn't a saved value. Keep accessible labels and explanatory text visible when you remove the example framing.
@@ -110,6 +111,7 @@ Keep the source of record in the host application if there is one. Provide an in
 | Signature Map | `.preview`, `.panels` | `.value` | `signaturemapchange` |
 | Ink Pass Order | `.preview` | `.value`, `.order` | `inkpassorderchange` |
 | Proof Flip | Current view, no separate draft | `.value` | `proofflipchange` |
+| Job Ticket | `.exportText` if valid | `.value` validated current ticket, not a saved record | `jobticketdownload` |
 | Paper Stock Folio | `.preview`, `.previewId` | `.value`, `.selectedId` | `paperstockfoliochange` |
 
 Do not poll the preview or treat focus, checking a box, or a pointer move as confirmation. The event payload is intended to be read, not mutated. Use stable IDs in domain records; labels are for people and can change between languages. Separate CSS themes and illustrations from stored state. A swatch tint is representative artwork, not a color profile.
