@@ -4,6 +4,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 
 ## Contents
 
+- [Exercise Proof Signoff](#exercise-proof-signoff)
 - [Preview the correct artifact](#preview-the-correct-artifact)
 - [Exercise Lift Register](#exercise-lift-register)
 - [Exercise Registration Dial](#exercise-registration-dial)
@@ -71,3 +72,7 @@ Use keyboard Apply and repeat it without further edits to verify a single change
 Serve the staged build and run `node scripts/ink-limit-browser.mjs`. Verify the four-channel sum, subtract the cap to obtain the signed difference, and confirm a changed draft does not write the applied values. Cancel should restore the last applied channels. Apply an above-cap draft intentionally and verify one event with the exact component summary. Repeat Apply and verify no duplicate event.
 
 Change the cap and channels by host assignment to exercise the equality case without a user event. Check a narrow touch viewport with reduced motion. This tests arithmetic and UI commitments, not a color profile, press limit, or physical output.
+
+## Exercise Proof Signoff
+
+Use `node scripts/proof-signoff-browser.mjs` against a fresh static build. Verify that the two required checkboxes can be checked by keyboard, optional entries can stay unchecked, and signoff records one snapshot. Toggle an optional entry, cancel, and check that the committed snapshot and event count did not change. Reset and confirm both the displayed status and public state return to the beginning. The same test checks narrow touch under reduced motion.
