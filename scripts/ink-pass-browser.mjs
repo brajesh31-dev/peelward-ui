@@ -11,6 +11,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy ink pass order install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#passes-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/ink-pass-order@1.0.0');
+  }
   await page.getByRole('link',{name:'Try ink pass order',exact:true}).click();
   await page.evaluate(()=>customElements.whenDefined('pw-ink-pass-order'));
   const card=page.locator('pw-ink-pass-order');
@@ -23,7 +28,7 @@ try{
   browser=await chromium.launch({executablePath:process.env.PEELWARD_CHROMIUM||undefined,args:['--no-sandbox']});
   const start=['base','detail','accent','key'];
   const moved=['base','accent','detail','key'];
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   assert.deepEqual(await d.ids(),{draft:start,value:start});
   const move=d.button('Move Accent plate up');
   await move.focus();
