@@ -61,9 +61,10 @@ For the GitHub Packages route, point only this scope at GitHub. If your registry
 
 ```sh
 npm install @brajesh31-dev/lift-register@1.0.0
+npm install @brajesh31-dev/registration-dial@1.0.0
 ```
 
-This is not a release on the public npm registry.
+[Registration Dial v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0) likewise includes its own tarball and checksum. Neither component was published on the public npm registry.
 
 ### A minimal integration
 
