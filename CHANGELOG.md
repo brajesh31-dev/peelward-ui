@@ -6,6 +6,10 @@ Component release entries are added only after the public archive and GitHub Pac
 
 No changes since the verified component release.
 
+## Paper Stock Folio 1.0.0
+
+[Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/paper-stock-folio-v1.0.0) and verified scoped GitHub package. Compare textured paper specimens by weight and finish, preview without writing, and explicitly commit one stable stock ID.
+
 ## Proof Signoff 1.0.0
 
 [Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-signoff-v1.0.0) and verified scoped GitHub package. Review required and optional checkpoints, cancel draft changes, and explicitly save a local proof inspection snapshot.
