@@ -8,6 +8,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Lift Register state model](#lift-register-state-model)
 - [Events and consumer ownership](#events-and-consumer-ownership)
 - [Registration Dial preview and applied offset](#registration-dial-preview-and-applied-offset)
+- [Trim Gauge marker classification](#trim-gauge-marker-classification)
 - [Add a control](#add-a-control)
 
 ## Repository boundaries
@@ -74,3 +75,20 @@ The host can render its own result or persist an offset after receiving an event
 ## Add a control
 
 Start from a distinct user task. Specify the accepted value, cancellation path, and non-drag alternative before choosing motion. Use a light project-specific palette with visible text and focus in every state. Give each component its own art and example; match the visual language without reusing images as interchangeable decoration. A new component needs a real demo, documented public behavior, and a reproducible validation path before it belongs in a release.
+
+
+## Trim Gauge marker classification
+
+Trim Gauge applies the same percentage inset to both axes in a normalized artwork box. Markers on an actual guide are included in the safe area; margins are not physical cut dimensions. A host supplies named positions, not actual file contents.
+
+```mermaid
+flowchart LR
+  Host["Normalized marker positions and labels"] --> Review["Classify against inclusive inset"]
+  Slider["Native safe-margin slider"] --> Draft["Preview inset percentage"]
+  Draft --> Review
+  Review --> List["Text status and risk list"]
+  Draft --> Apply["Apply margin"]
+  Apply --> State["Committed margin and changed-value event"]
+```
+
+Keep a host export or proof judgment separate from the visual classification. A marker represents a point, not the full extent of a line of text or an image. Don't claim that every element inside the guide will survive a production cut unless the host can verify that independently.
