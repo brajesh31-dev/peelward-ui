@@ -6,6 +6,10 @@ Component release entries are added only after the public archive and GitHub Pac
 
 No changes since the verified component release.
 
+## Ink Pass Order 1.0.0
+
+[Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-pass-order-v1.0.0) and verified scoped GitHub package. Reorder named ink passes with focus-safe native controls, preview the sequence, and explicitly apply an immutable list of IDs.
+
 ## Signature Map 1.0.0
 
 [Published GitHub Release](https://github.com/brajesh31-dev/peelward-ui/releases/tag/signature-map-v1.0.0) and verified scoped GitHub package. Map a nested booklet to front and back panels, inspect intentional blanks and apply page count and binding direction.
