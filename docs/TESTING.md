@@ -12,6 +12,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 - [Exercise Ink Limit Card](#exercise-ink-limit-card)
 - [Review actual browser evidence](#review-actual-browser-evidence)
 - [Distinguish local and hosted checks](#distinguish-local-and-hosted-checks)
+- [Exercise Paper Stock Folio](#exercise-paper-stock-folio)
 
 ## Preview the correct artifact
 
@@ -76,3 +77,7 @@ Change the cap and channels by host assignment to exercise the equality case wit
 ## Exercise Proof Signoff
 
 Use `node scripts/proof-signoff-browser.mjs` against a fresh static build. Verify that the two required checkboxes can be checked by keyboard, optional entries can stay unchecked, and signoff records one snapshot. Toggle an optional entry, cancel, and check that the committed snapshot and event count did not change. Reset and confirm both the displayed status and public state return to the beginning. The same test checks narrow touch under reduced motion.
+
+## Exercise Paper Stock Folio
+
+Run `node scripts/paper-stock-browser.mjs` after the static build. Start on Cotton Rag; use an arrow key to preview Cloud Vellum without changing the committed ID, then cancel and verify both IDs return to Cotton Rag. Trigger an explicit apply, verify the emitted stock record is immutable, and set a new selection from the host without emitting another user event. Repeat on a narrow touch viewport under reduced motion and check for horizontal overflow.
