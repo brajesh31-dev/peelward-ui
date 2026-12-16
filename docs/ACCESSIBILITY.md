@@ -10,6 +10,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Verify on the actual page](#verify-on-the-actual-page)
 - [Align by numbers instead of dragging](#align-by-numbers-instead-of-dragging)
 - [Read trim risks without color](#read-trim-risks-without-color)
+- [Read ink coverage without seeing the bars](#read-ink-coverage-without-seeing-the-bars)
 
 ## Equivalent paths
 
@@ -56,3 +57,10 @@ Set an offset, cancel it, and check that the committed result did not change. Se
 The illustration uses glacier-blue guides and contrasting crop ticks, but every marker also belongs to a named textual list with a readable status. The title of a marker and whether it is safe must remain available without relying on color or precise pointer placement.
 
 Use the native Safe margin slider with arrows, Home, and End, then compare the preview and applied values. Cancel preview restores the last applied guide. A count changing while the slider moves is not confirmation that a cut happened. Ensure focus, exact values, and the named Apply action are available without any motion.
+
+
+## Read ink coverage without seeing the bars
+
+Each native field has a full channel name and an exact integer value. The outcome uses a visible total and text for below, at, or above the configured cap. A colored bar alone does not communicate whether the target is exceeded, and the chosen illustrative inks do not imply a predicted print color.
+
+Use the fields with the keyboard and verify that updating the draft does not silently commit it. Both Apply and Cancel remain readable with reduced motion. On a narrow viewport, check that each signed result and field name stays legible without horizontal scrolling.
