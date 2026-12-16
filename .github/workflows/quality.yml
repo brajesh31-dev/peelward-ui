@@ -23,5 +23,7 @@ jobs:
       - run: npm run build
       - run: npm run test:browser
       - run: node scripts/registration-browser.mjs
+      - run: node scripts/trim-gauge-browser.mjs
       - run: npm pack --dry-run ./components/lift-register
       - run: npm pack --dry-run ./components/registration-dial
+      - run: npm pack --dry-run ./components/trim-gauge
