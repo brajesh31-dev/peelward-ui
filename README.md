@@ -125,9 +125,25 @@ npm install @brajesh31-dev/paper-stock-folio@1.0.0
 npm install @brajesh31-dev/signature-map@1.0.0
 npm install @brajesh31-dev/ink-pass-order@1.0.0
 npm install @brajesh31-dev/proof-flip@1.0.0
+npm install @brajesh31-dev/job-ticket@1.0.0
 ```
 
-[Registration Dial v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0) likewise includes its own tarball and checksum. [Trim Gauge v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0) provides a separate tarball and checksum as well. [Ink Limit Card v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-limit-card-v1.0.0) provides a separate tarball and checksum as well. [Proof Signoff v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-signoff-v1.0.0) provides a separate tarball and checksum as well. [Paper Stock Folio v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/paper-stock-folio-v1.0.0) provides a separate tarball and checksum as well. [Signature Map v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/signature-map-v1.0.0) provides a separate tarball and checksum as well. [Ink Pass Order v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-pass-order-v1.0.0) provides a separate tarball and checksum as well. [Proof Flip v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-flip-v1.0.0) provides a separate tarball and checksum as well. These are not public npm registry releases.
+### Verified distribution
+
+| Component | GitHub Packages | Standalone release |
+| --- | --- | --- |
+| Lift Register | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/lift-register) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/lift-register-v1.0.0) |
+| Registration Dial | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/registration-dial) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0) |
+| Trim Gauge | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/trim-gauge) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0) |
+| Ink Limit Card | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/ink-limit-card) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-limit-card-v1.0.0) |
+| Proof Signoff | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/proof-signoff) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-signoff-v1.0.0) |
+| Paper Stock Folio | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/paper-stock-folio) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/paper-stock-folio-v1.0.0) |
+| Signature Map | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/signature-map) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/signature-map-v1.0.0) |
+| Ink Pass Order | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/ink-pass-order) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-pass-order-v1.0.0) |
+| Proof Flip | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/proof-flip) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-flip-v1.0.0) |
+| Job Ticket | [Package 1.0.0](https://github.com/brajesh31-dev/peelward-ui/pkgs/npm/job-ticket) | [Archive and checksum](https://github.com/brajesh31-dev/peelward-ui/releases/tag/job-ticket-v1.0.0) |
+
+These are GitHub Packages, not public npm registry releases. For a complete new project, open the [repository](https://github.com/brajesh31-dev/peelward-ui), choose **Use this template**, and follow the [starter guide](TEMPLATE.md). For a fixed version, select a starter archive from [GitHub Releases](https://github.com/brajesh31-dev/peelward-ui/releases).
 
 ### A minimal integration
 
