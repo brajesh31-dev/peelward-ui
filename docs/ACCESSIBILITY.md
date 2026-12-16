@@ -1,0 +1,42 @@
+# Accessibility
+
+Lift Register must let an operator place or return the seal without needing a precise drag, color distinction, or animated reveal. The browser demo shows the accessible paths that an embedding page should preserve.
+
+## Contents
+
+- [Equivalent paths](#equivalent-paths)
+- [Focus and status](#focus-and-status)
+- [Reduced motion and legibility](#reduced-motion-and-legibility)
+- [Verify on the actual page](#verify-on-the-actual-page)
+
+## Equivalent paths
+
+| Intent | Native or keyboard route | What to verify |
+| --- | --- | --- |
+| Lift the seal | Tab to **Lift seal**, then Enter or Space. | The visual preview can change, but the committed state remains available. |
+| Place deliberately | Use **Place seal** instead of dragging to the proof. | The placed result and seal identity are visible and communicated in the control's status. |
+| Recover from a placement | Use **Undo placement**. | The seal is available again; focus has not dropped into an inaccessible stage. |
+| Restore the initial condition | Use **Reset** when the example exposes it. | The displayed state and readout agree. Reset is not an external approval or deletion. |
+| Cancel pointer manipulation | Interrupt or release outside the accepted target without relying on a successful drop. | The result stays available and does not emit a placement event. |
+| Navigate onward | Use Tab and Shift+Tab before, during, and after the interaction. | A decorative lifted layer never traps focus or blocks the native alternatives. |
+
+The native choices are part of the primary interface, not hidden fallback buttons. Preserve their accessible names and meaningful disabled states if embedding in a custom layout.
+
+## Focus and status
+
+Keep a visible focus indicator over the actual light palette and proof art. After placing or undoing, check the browser's focused element rather than assuming it remained on a control that is now unavailable. Keep the labeled **Lift register status** readable. If a host adds an announcement, avoid repeating a component announcement for the same operation. A provisional hover, drag position, or rounded progress value does not need a stream of voiced updates.
+
+Make the seal identifier and placed/available result explicit in text or programmatic state. Do not rely on hue, texture, card angle, or motion to encode whether placement was accepted. Meaningful context in the art should also be available in text; purely decorative fragments should not add tab stops.
+
+## Reduced motion and legibility
+
+Test with `prefers-reduced-motion` enabled and disabled. Decorative peeling or settling can be shortened or omitted, but the button path, valid drop, event, and status must still work. Check narrow widths, enlarged text, page zoom, and forced colors where the browser supports them. Verify label wrapping and adequate targets on the actual page, including the state in which the button group is at its longest.
+
+## Verify on the actual page
+
+1. Use only the keyboard to enter, lift, place, undo, reset, and leave the component. Record any focus loss and whether the status communicates the result.
+2. On touch hardware or clearly labeled emulation, place once, abort another lift, and try scrolling beside the proof. Confirm canceled input never publishes a placement.
+3. Repeat the intentional action with reduced motion. Compare committed state and event detail, not transition duration.
+4. Use a named screen reader/browser combination to check names, order, and announcement timing. Record what was actually evaluated.
+
+Automated roles, focus, and event checks are useful evidence; they are not a screen-reader or cross-engine certification. Pair this guide with [Testing](TESTING.md) and record which evidence is still missing.
