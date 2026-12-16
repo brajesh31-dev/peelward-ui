@@ -4,6 +4,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 
 ## Contents
 
+- [Proof Signoff draft and snapshot](#proof-signoff-draft-and-snapshot)
 - [Repository boundaries](#repository-boundaries)
 - [Lift Register state model](#lift-register-state-model)
 - [Events and consumer ownership](#events-and-consumer-ownership)
@@ -110,3 +111,7 @@ flowchart LR
 ```
 
 Keep the numerical summary and the applied snapshot separate. An above-cap preview remains informational. An embedding application may enforce its own workflow rules after checking the relevant production data.
+
+## Proof Signoff draft and snapshot
+
+The host supplies checkpoint IDs and labels with required flags. The element stores current checked IDs and derives missing required IDs without touching committed state. The signoff action copies an immutable snapshot once the required entries are checked. Cancel restores the last committed selection; reset clears the review and announces a reset only when committed state existed. This is local UI state, not a durable approval or identity record.
