@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">A light print-job receipt with a perforated release edge and four clearly labelled metadata rows</title>
+<defs><pattern id="grain" width="19" height="16" patternUnits="userSpaceOnUse"><path d="M2 3h1m9 6h1" stroke="#695a45" opacity=".17"/></pattern><pattern id="perfs" width="10" height="8" patternUnits="userSpaceOnUse"><path d="M0 4h5" stroke="#a48c70"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#e7e5d4"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M34 34h472v651H34z" fill="none" stroke="#9e9a83"/>
+<g fill="#435c49" font-family="Georgia,serif"><text x="55" y="80" font-size="21" letter-spacing="4">PEELWARD</text><text x="55" y="135" font-size="44">Job Ticket</text></g>
+<path d="M55 152h430m-430 470h430" stroke="#9e9b81"/>
+<g transform="translate(99 184) rotate(-5 172 207)">
+ <path d="M7 10h346v380l-21 23H7z" fill="#706250" opacity=".22"/>
+ <path d="M0 0h346v380l-21 23H0z" fill="#fbf1da" stroke="#a28d74" stroke-width="2"/>
+ <path d="M10 12h325v365H10z" fill="none" stroke="#dbc6a2"/>
+ <path d="M25 27h304v42H25z" fill="#dcdfc6" stroke="#a5a98c"/>
+ <text x="37" y="54" fill="#405948" font-family="monospace" font-size="18" letter-spacing="2">PEELWARD JOB TICKET</text>
+ <path d="M27 104h292m-292 55h292m-292 55h292m-292 55h292m-292 55h292" stroke="#bcaa8b"/>
+ <g fill="#695943" font-family="monospace" font-size="13"><text x="28" y="137">JOB ID</text><text x="28" y="192">TITLE</text><text x="28" y="247">COPIES</text><text x="28" y="302">PAPER STOCK</text></g>
+ <g fill="#4b5541" font-family="Georgia,serif" font-size="20"><text x="133" y="139">PW-042</text><text x="133" y="194">Headland trail cards</text><text x="133" y="249">120</text><text x="133" y="304">Cotton Rag</text></g>
+ <path d="M10 360h325v8H10z" fill="url(#perfs)"/>
+ <text x="26" y="385" fill="#715c43" font-family="monospace" font-size="13" letter-spacing="1">DETACH / LOCAL TEXT</text>
+ <path d="M325 403v-23h21z" fill="#dfc9a4" stroke="#a28d74"/>
+</g>
+<text x="55" y="653" fill="#58614a" font-family="monospace" font-size="14" letter-spacing="1.5">JOB HANDOFF SLIP / J-10</text>
+</svg>
