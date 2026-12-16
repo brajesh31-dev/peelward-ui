@@ -11,6 +11,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy trim gauge install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#trim-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/trim-gauge@1.0.0');
+  }
   await page.getByRole('link',{name:/Try the trim gauge/i}).click();
   await page.evaluate(()=>customElements.whenDefined('pw-trim-gauge'));
   const gauge=page.locator('pw-trim-gauge');
@@ -24,7 +29,7 @@ async function open(options){
 try{
   for(let i=0;;i++){try{if((await fetch(base)).ok)break;}catch(e){if(i===49)throw e;}if(i===49)throw Error('No preview server');await new Promise(r=>setTimeout(r,70));}
   browser=await chromium.launch({executablePath:process.env.PEELWARD_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   assert.deepEqual(await d.state(),{margin:10});
   assert.deepEqual(await d.gauge.evaluate(e=>e.range),{min:0,max:24,step:1});
   const initialReview=await d.review.innerText();
