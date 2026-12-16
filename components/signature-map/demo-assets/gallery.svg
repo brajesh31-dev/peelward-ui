@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Three stepped folded booklet sheets with numbered wine-ink panel marks and a blank padded slot</title>
+<defs><pattern id="grain" width="19" height="16" patternUnits="userSpaceOnUse"><path d="M2 3h1m9 6h1" stroke="#5d554b" opacity=".15"/></pattern><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="m0 10 10-10" stroke="#bda28e" stroke-width=".7" opacity=".65"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#e8e0d5"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M34 34h472v651H34z" fill="none" stroke="#a19181"/>
+<g fill="#664258" font-family="Georgia,serif"><text x="55" y="80" font-size="21" letter-spacing="4">PEELWARD</text><text x="55" y="135" font-size="44">Signature Map</text></g><path d="M55 154h430m-430 468h430" stroke="#9d8676"/>
+<g transform="translate(88 202) rotate(-9 182 115)">
+<path d="M5 8h180l182 17v232l-182-19H5z" fill="#68564e" opacity=".18"/>
+<path d="M0 0h180l182 16v232l-182-19H0z" fill="#ddd3bd" stroke="#9b8973"/><path d="M180 0v229" stroke="#978774"/>
+<g fill="#68475c" font-family="Georgia,serif" font-size="27"><text x="28" y="57">08</text><text x="302" y="63">05</text></g>
+</g>
+<g transform="translate(73 259) rotate(7 205 106)">
+<path d="M7 11h190l193 12v218l-193-14H7z" fill="#6b514c" opacity=".2"/>
+<path d="M0 0h190l193 12v216l-193-13H0z" fill="#f0dfc7" stroke="#aa887b"/><path d="M190 0v215" stroke="#a08275"/>
+<g fill="#7c4960" font-family="Georgia,serif" font-size="28"><text x="25" y="56">10</text><text x="319" y="62">03</text></g>
+</g>
+<g transform="translate(78 335) rotate(-4 190 113)">
+<path d="M7 11h189l192 18v224l-192-19H7z" fill="#685351" opacity=".22"/>
+<path d="M0 0h190l190 18v224l-190-20H0z" fill="#f9eed8" stroke="#a9887e"/>
+<path d="M190 0l190 18v224l-190-20z" fill="#f3e5ce"/><path d="M190 0v222" stroke="#9c7a75"/>
+<path d="M16 17h154v187H16z" fill="url(#hatch)" stroke="#bc9f89"/><path d="M209 20l155 15v186l-155-17z" fill="none" stroke="#bc9f89"/>
+<g fill="#785166" font-family="monospace" font-size="13" letter-spacing="2"><text x="27" y="43">LEFT / PAD</text><text x="221" y="53">RIGHT / FRONT</text></g>
+<g fill="#6e405b" font-family="Georgia,serif" font-size="44"><text x="35" y="123">Blank</text><text x="226" y="133">Page 1</text></g>
+<path d="M27 160h132m-132 14h91m103-14 132 11m-132 3 91 8" stroke="#ac8e82"/>
+</g>
+<text x="55" y="653" fill="#654d58" font-family="monospace" font-size="14" letter-spacing="1.5">10 PAGES / 3 SHEETS / B-07</text>
+</svg>
