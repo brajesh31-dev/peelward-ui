@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peelward UI | Print Room Interaction Gallery</title>
-<meta name="description" content="Peelward UI by Brajesh Kumar is a browser-native print-room gallery. Explore seven standalone controls for print proofing, from seal placement, plate alignment, and paper stock to a folded booklet map.">
+<meta name="description" content="Peelward UI by Brajesh Kumar is a browser-native print-room gallery. Explore eight standalone controls for print proofing, from seal placement and plate alignment to booklet layout and planning ink-pass order.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f4eadb">
 <link rel="canonical" href="https://brajesh31-dev.github.io/peelward-ui/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Peelward UI">
 <meta property="og:title" content="Peelward UI | A print room for the web">
-<meta property="og:description" content="Try seven browser-native print-room interactions with distinct preview and commit states.">
+<meta property="og:description" content="Try eight browser-native print-room interactions with distinct preview and commit states.">
 <meta property="og:url" content="https://brajesh31-dev.github.io/peelward-ui/">
 <meta property="og:image" content="https://brajesh31-dev.github.io/peelward-ui/art/peelward-cover.png">
 <meta property="og:image:width" content="1200">
@@ -42,7 +42,7 @@
     </section>
 
     <section class="catalog" aria-labelledby="catalog-title">
-      <header class="rule-heading"><h2 id="catalog-title">Interaction studies</h2><span>07 / DEMO ENTRIES</span></header>
+      <header class="rule-heading"><h2 id="catalog-title">Interaction studies</h2><span>08 / DEMO ENTRIES</span></header>
       <article id="register" class="study" aria-labelledby="register-title">
         <figure class="study-figure">
           <img src="./art/lift-register-plate.svg" width="730" height="482" alt="Inspection sheet P-042 alongside a lavender seal that has been placed in the proof register">
@@ -222,6 +222,25 @@
             <button type="button" id="copy-signature-install" hidden>Copy signature map install command</button>
             <p id="signature-install-status" role="status"></p>
             <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/signature-map-v1.0.0">Signature Map release archive and checksum</a>
+          </div>
+        </div>
+      </article>
+      <article id="ink-pass-order" class="study study-passes" aria-labelledby="passes-title">
+        <figure class="study-figure">
+          <img src="./components/ink-pass-order/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="Four stepped print-pass slips with separate ochre, teal, plum, and charcoal ink edges.">
+          <figcaption><span>PLATE H / SEQUENCE</span><span>INK LAYERS IN ORDER</span></figcaption>
+        </figure>
+        <div class="study-body">
+          <div class="study-meta"><span class="index-mark">08</span><span class="status-chip">Component study</span></div>
+          <h3 id="passes-title">Ink Pass Order</h3>
+          <p>Reorder named ink passes without dragging. The layered slips and numbered list show the draft sequence while you decide whether to apply it.</p>
+          <ul class="capabilities" aria-label="Input and state support">
+            <li>Focus-safe move buttons</li><li>Named ink passes</li><li>Explicit apply</li><li>Cancel preview</li>
+          </ul>
+          <a class="primary" href="./components/ink-pass-order/demo.html">Try ink pass order</a>
+          <div class="study-links">
+            <a href="./components/ink-pass-order/README.md">API guide</a>
+            <a href="./components/ink-pass-order/index.js" download="ink-pass-order.js">Download JS</a>
           </div>
         </div>
       </article>
