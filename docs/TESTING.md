@@ -14,6 +14,7 @@ The standalone Lift Register demo is the working fixture. Test it with real cont
 - [Distinguish local and hosted checks](#distinguish-local-and-hosted-checks)
 - [Exercise Paper Stock Folio](#exercise-paper-stock-folio)
 - [Exercise Signature Map](#exercise-signature-map)
+- [Exercise Ink Pass Order](#exercise-ink-pass-order)
 
 ## Preview the correct artifact
 
@@ -86,3 +87,7 @@ Run `node scripts/paper-stock-browser.mjs` after the static build. Start on Cott
 ## Exercise Signature Map
 
 After building the gallery, run `node scripts/signature-map-browser.mjs`. For ten pages, assert that the first sheet front contains one blank and page one; on the back confirm page two and one blank. Verify applying right binding swaps the columns and produces one changed snapshot. Changing side or sheet must not emit a settings event. Cancel must restore applied settings. Repeat with touch and reduced motion, checking panel labels and overflow.
+
+## Exercise Ink Pass Order
+
+Run `node scripts/ink-pass-browser.mjs` against the built gallery. Move a named pass by keyboard, assert the draft changed but the committed order and event count did not, and check focus remains on the moved pass. Cancel once and apply a changed order once; mark boundary moves separately. Repeat with native button taps on a 390px reduced-motion viewport.
