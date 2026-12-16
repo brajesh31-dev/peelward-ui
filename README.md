@@ -93,9 +93,10 @@ npm install @brajesh31-dev/registration-dial@1.0.0
 npm install @brajesh31-dev/trim-gauge@1.0.0
 npm install @brajesh31-dev/ink-limit-card@1.0.0
 npm install @brajesh31-dev/proof-signoff@1.0.0
+npm install @brajesh31-dev/paper-stock-folio@1.0.0
 ```
 
-[Registration Dial v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0) likewise includes its own tarball and checksum. [Trim Gauge v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0) provides a separate tarball and checksum as well. [Ink Limit Card v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-limit-card-v1.0.0) provides a separate tarball and checksum as well. [Proof Signoff v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-signoff-v1.0.0) provides a separate tarball and checksum as well. These are not public npm registry releases.
+[Registration Dial v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0) likewise includes its own tarball and checksum. [Trim Gauge v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0) provides a separate tarball and checksum as well. [Ink Limit Card v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-limit-card-v1.0.0) provides a separate tarball and checksum as well. [Proof Signoff v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-signoff-v1.0.0) provides a separate tarball and checksum as well. [Paper Stock Folio v1.0.0](https://github.com/brajesh31-dev/peelward-ui/releases/tag/paper-stock-folio-v1.0.0) provides a separate tarball and checksum as well. These are not public npm registry releases.
 
 ### A minimal integration
 
