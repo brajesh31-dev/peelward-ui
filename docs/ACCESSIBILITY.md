@@ -13,6 +13,7 @@ Lift Register must let an operator place or return the seal without needing a pr
 - [Read trim risks without color](#read-trim-risks-without-color)
 - [Read ink coverage without seeing the bars](#read-ink-coverage-without-seeing-the-bars)
 - [Paper Stock Folio specimen selection](#paper-stock-folio-specimen-selection)
+- [Signature Map panel and blank labels](#signature-map-panel-and-blank-labels)
 
 ## Equivalent paths
 
@@ -74,3 +75,7 @@ Each checkpoint uses a native checkbox. Tab between controls and use Space to to
 ## Paper Stock Folio specimen selection
 
 The specimen deck is a native radio group. Tab enters the group at its checked option; the arrow keys move among the choices. Check the user-visible paper name, weight and finish to distinguish stocks without relying on the artwork. The selected radio previews a specimen but does not commit it. Follow with **Apply stock** to save it or **Cancel preview** to restore the radio and readout. At reduced motion, the preview still changes immediately; the paper flourish is not needed to understand the result.
+
+## Signature Map panel and blank labels
+
+Use the labeled page-count field and native selectors for binding, sheet and side. The displayed diagram alone is not the map: its left and right panel labels include the page number or the word **Blank**. Inspect either side without saving. Apply or cancel edits from the separate action buttons. Reduced motion changes sides without the decorative flip, with the same textual panel order.
