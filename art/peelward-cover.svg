@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <title>Peelward UI print room</title>
+  <desc>A lavender inspection seal rests across a clay-colored press board with an ink barcode and ochre register marks.</desc>
+  <defs>
+    <pattern id="paper" width="17" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="4" r=".65" fill="#74604d" opacity=".22"/>
+      <circle cx="12" cy="11" r=".45" fill="#74604d" opacity=".19"/>
+    </pattern>
+    <pattern id="liner" width="15" height="12" patternUnits="userSpaceOnUse">
+      <path d="M1 0v12" stroke="#b69667" stroke-width="1" opacity=".3"/>
+    </pattern>
+    <linearGradient id="film" x2=".76" y2="1">
+      <stop stop-color="#e5d9ee"/>
+      <stop offset="1" stop-color="#bfaaca"/>
+    </linearGradient>
+    <linearGradient id="board" x2="0" y2="1">
+      <stop stop-color="#e0d2c7"/>
+      <stop offset="1" stop-color="#cdbbb1"/>
+    </linearGradient>
+    <g id="mark" stroke="#815539" fill="none">
+      <circle r="5"/><path d="M-10 0h20M0-10v20"/>
+    </g>
+  </defs>
+  <rect width="1200" height="630" fill="#f4eadb"/>
+  <rect width="1200" height="630" fill="url(#paper)"/>
+  <path d="M54 72h1092M54 564h1092" fill="none" stroke="#8e7668"/>
+  <g font-family="monospace" font-size="16" letter-spacing="3" fill="#843c28">
+    <text x="55" y="51">PEELWARD UI / PRINT ROOM</text>
+    <text x="1145" y="51" text-anchor="end">STUDY 01</text>
+    <text x="55" y="592">INSPECT · LIFT · REGISTER</text>
+    <text x="1145" y="592" text-anchor="end">BRAJESH KUMAR</text>
+  </g>
+  <text x="58" y="250" font-family="Georgia, serif" font-size="99" fill="#302634">Tools for</text>
+  <text x="56" y="350" font-family="Georgia, serif" font-size="99" font-style="italic" fill="#302634">the print room.</text>
+  <text x="61" y="409" font-family="sans-serif" font-size="24" fill="#574857">Small, deliberate interactions for the web.</text>
+  <g transform="translate(716 120)">
+    <rect width="425" height="396" rx="12" fill="#bba59a" opacity=".37" x="4" y="7"/>
+    <rect width="425" height="396" rx="10" fill="url(#board)" stroke="#867268"/>
+    <rect x="18" y="18" width="389" height="360" fill="#f2e6d3" stroke="#b99d7e"/>
+    <rect x="28" y="29" width="369" height="339" fill="url(#paper)" stroke="#d0bba2"/>
+    <path d="M49 77h321M49 329h321" stroke="#a9907c"/>
+    <use href="#mark" x="50" y="54"/><use href="#mark" x="373" y="54"/>
+    <use href="#mark" x="50" y="352"/><use href="#mark" x="373" y="352"/>
+    <text x="75" y="58" font-family="monospace" font-size="13" letter-spacing="2" fill="#8b4029">INSPECTION REGISTER</text>
+    <rect x="69" y="121" width="266" height="155" fill="#dec5a1" stroke="#a48c70"/>
+    <rect x="69" y="121" width="266" height="155" fill="url(#liner)"/>
+    <g transform="translate(84 115) rotate(-7 135 82)">
+      <rect x="2" y="7" width="269" height="161" fill="#543943" opacity=".2"/>
+      <path d="M0 12 12 0h244l12 12v139l-12 12H12L0 151Z" fill="url(#film)" stroke="#68546d" stroke-width="2"/>
+      <path d="M9 18 18 9h231l10 9v126l-10 10H18l-9-10Z" fill="none" stroke="#8e7597"/>
+      <rect x="23" y="22" width="21" height="21" fill="#dfb566" stroke="#976d39"/>
+      <use href="#mark" x="33" y="32"/>
+      <text x="55" y="37" font-family="monospace" font-size="14" fill="#533e5b">P—042 / VERIFIED</text>
+      <text x="22" y="87" font-family="Georgia, serif" font-size="36" fill="#34283b">Inspection</text>
+      <text x="22" y="123" font-family="Georgia, serif" font-size="36" fill="#34283b">Seal</text>
+      <path d="M179 132v-31m7 31V94m7 38V99m7 33v-24m7 24V89m7 43V95m7 37v-27m7 27v-23m7 23v-35m7 35v-29" stroke="#514056" stroke-width="1.7"/>
+    </g>
+    <circle cx="363" cy="116" r="18" fill="#e4b75f" stroke="#805333"/>
+    <path d="m355 116 5 5 11-13" fill="none" stroke="#524036" stroke-width="2.5"/>
+    <text x="49" y="313" font-family="monospace" font-size="12" letter-spacing="2" fill="#775544">01 / FILM STOCK</text>
+  </g>
+</svg>
