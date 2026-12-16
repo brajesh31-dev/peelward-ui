@@ -7,6 +7,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Repository boundaries](#repository-boundaries)
 - [Lift Register state model](#lift-register-state-model)
 - [Events and consumer ownership](#events-and-consumer-ownership)
+- [Registration Dial preview and applied offset](#registration-dial-preview-and-applied-offset)
 - [Add a control](#add-a-control)
 
 ## Repository boundaries
@@ -52,6 +53,23 @@ flowchart LR
 ```
 
 Treat DOM events as UI input, not trusted instructions. Browser code can dispatch another event with the same name. Keep server authorization and job approval in a separate application layer, and never turn a sample event into an upload silently. See [Privacy](PRIVACY.md) and [Integration](INTEGRATION.md).
+
+## Registration Dial preview and applied offset
+
+Registration Dial compares two locally drawn print layers. A fixed reference plate provides a baseline; the moving plate shows a signed integer offset for each axis. This illustration is a browser coordinate model, not a calibration interface for a printer or an approval record.
+
+```mermaid
+flowchart LR
+  Input["Native offset fields or plate gesture"] --> Draft["Provisional x / y"]
+  Draft --> Preview["Draw moving ink and show signed values"]
+  Draft --> Cancel["Cancel: restore last applied offset"]
+  Draft --> Apply["Explicit Apply"]
+  Apply --> Commit["Commit one valid x / y snapshot"]
+  Reset["Reset to zero"] --> Commit
+  Commit --> Event["Emit registrationdialchange only on change"]
+```
+
+The host can render its own result or persist an offset after receiving an event. Do not interpret a pointer move as approval or invoke a printer from a control callback. A repeated reset when the committed position is already zero does not produce a duplicate commit.
 
 ## Add a control
 
