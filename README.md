@@ -19,6 +19,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 - [📐 Explore Trim Gauge](#explore-trim-gauge)
 - [🖋️ Explore Ink Limit Card](#explore-ink-limit-card)
 - [🗂️ Explore Proof Signoff](#explore-proof-signoff)
+- [📄 Explore Paper Stock Folio](#explore-paper-stock-folio)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -64,6 +65,12 @@ Ink Limit Card compares a sum of four integer channel percentages against a cap 
 [Try Proof Signoff](https://brajesh31-dev.github.io/peelward-ui/components/proof-signoff/demo.html) · [Read its component API](components/proof-signoff/README.md)
 
 Proof Signoff collects several review findings into one local decision. The host supplies which checkpoints are required. Each checkbox edits the draft, while **Sign off proof** saves a separate snapshot only once the required checks are marked. Optional checks never hold up a signoff. Unlike Lift Register, this is an inspection checklist, not the transfer of a single mark. The snapshot does not identify the inspector or prove formal approval.
+
+## Explore Paper Stock Folio
+
+[Try Paper Stock Folio](https://brajesh31-dev.github.io/peelward-ui/components/paper-stock-folio/demo.html) · [Read its component API](components/paper-stock-folio/README.md)
+
+Paper Stock Folio is a specimen chooser. The host labels each paper and supplies its weight and finish. Use the native radio group to inspect a stock, then **Apply stock** to set it or **Cancel preview** to return to the saved choice. The simulated textures help distinguish choices; they are not calibrated color samples.
 
 ## Use it in your project
 
