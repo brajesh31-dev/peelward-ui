@@ -190,6 +190,13 @@
             <a href="./components/paper-stock-folio/README.md">API guide</a>
             <a href="./components/paper-stock-folio/index.js" download="paper-stock-folio.js">Download JS</a>
           </div>
+          <div class="package-install" aria-label="Paper Stock Folio GitHub Packages install">
+            <p class="kicker">GITHUB PACKAGES / 1.0.0</p>
+            <code id="stock-install" tabindex="0">npm install @brajesh31-dev/paper-stock-folio@1.0.0</code>
+            <button type="button" id="copy-stock-install" hidden>Copy paper stock folio install command</button>
+            <p id="stock-install-status" role="status"></p>
+            <a href="https://github.com/brajesh31-dev/peelward-ui/releases/tag/paper-stock-folio-v1.0.0">Paper Stock Folio release archive and checksum</a>
+          </div>
         </div>
       </article>
     </section>
@@ -220,7 +227,7 @@
   </footer>
 </div>
 <script type="module">
-for(const name of ['lift','registration','trim','ink','proof']){
+for(const name of ['lift','registration','trim','ink','proof','stock']){
 const button=document.getElementById('copy-'+name+'-install'), line=document.getElementById(name+'-install'), status=document.getElementById(name+'-install-status');
 button.hidden=false;
 button.addEventListener('click',async()=>{
