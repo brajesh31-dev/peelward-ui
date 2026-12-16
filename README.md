@@ -20,6 +20,7 @@ Peelward is a small collection of browser-native Web Components. Its first study
 - [🖋️ Explore Ink Limit Card](#explore-ink-limit-card)
 - [🗂️ Explore Proof Signoff](#explore-proof-signoff)
 - [📄 Explore Paper Stock Folio](#explore-paper-stock-folio)
+- [📖 Explore Signature Map](#explore-signature-map)
 - [📦 Use it in your project](#use-it-in-your-project)
 - [⌨️ Input and accessibility](#input-and-accessibility)
 - [🧭 Architecture](#architecture)
@@ -71,6 +72,12 @@ Proof Signoff collects several review findings into one local decision. The host
 [Try Paper Stock Folio](https://brajesh31-dev.github.io/peelward-ui/components/paper-stock-folio/demo.html) · [Read its component API](components/paper-stock-folio/README.md)
 
 Paper Stock Folio is a specimen chooser. The host labels each paper and supplies its weight and finish. Use the native radio group to inspect a stock, then **Apply stock** to set it or **Cancel preview** to return to the saved choice. The simulated textures help distinguish choices; they are not calibrated color samples.
+
+## Explore Signature Map
+
+[Try Signature Map](https://brajesh31-dev.github.io/peelward-ui/components/signature-map/demo.html) · [Read its component API](components/signature-map/README.md)
+
+Signature Map lays out one nested, saddle-stitched booklet, padding the page count to whole four-panel sheets. Inspect a sheet from either side to see both page numbers and explicit blanks. Binding direction switches which panel appears left or right. The map does not control duplex flip, paper feed, creep compensation, or any printer setting. It is a planning diagram, not a print command.
 
 ## Use it in your project
 
