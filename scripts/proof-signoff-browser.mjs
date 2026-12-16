@@ -12,6 +12,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy proof signoff install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#proof-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/proof-signoff@1.0.0');
+  }
   await page.getByRole('link',{name:'Try proof signoff',exact:true}).click();
   await page.evaluate(()=>customElements.whenDefined('pw-proof-signoff'));
   const card=page.locator('pw-proof-signoff');
@@ -27,7 +32,7 @@ try{
     await wait(70);
   }
   browser=await chromium.launch({executablePath:process.env.PEELWARD_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   const sign='Sign off proof', cancel='Cancel preview', reset='Reset inspection';
   assert.equal(await d.value(),null);
   assert.equal((await d.preview()).missingRequired.length,2);
