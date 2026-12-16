@@ -13,6 +13,7 @@ Peelward UI models a local print-proof interaction: separate a seal from its bac
 - [Ink Limit Card arithmetic and state](#ink-limit-card-arithmetic-and-state)
 - [Add a control](#add-a-control)
 - [Paper Stock Folio preview and committed stock](#paper-stock-folio-preview-and-committed-stock)
+- [Signature Map sheet ordering](#signature-map-sheet-ordering)
 
 ## Repository boundaries
 
@@ -120,3 +121,7 @@ The host supplies checkpoint IDs and labels with required flags. The element sto
 ## Paper Stock Folio preview and committed stock
 
 The host owns the stock list and specifies stable IDs, labels, weight, finish, and optional presentation fields. The component stores two IDs: the committed selection and the specimen being inspected. The radio group and material preview derive from the latter. Host updates establish current state without simulating a user event. Only a changed **Apply stock** emits a frozen snapshot. Cancel returns to the committed specimen without writing. The skin textures are decorative; serialized choices should use stock IDs, never measured colors inferred from artwork.
+
+## Signature Map sheet ordering
+
+A nested saddle-stitched signature uses four panels per sheet. If the requested page count is *N*, pad to *M = 4 × ceil(N / 4)* slots. For zero-based outer-to-inner sheet *i*, the left-bound front has slots *M − 2i* and *1 + 2i*; the back has *2 + 2i* and *M − 1 − 2i*. If a slot exceeds *N*, the diagram labels it blank. Right binding swaps each spread’s two columns. The math is independent of the sheet and side being inspected, which are view-only state. An applied snapshot stores page count and binding direction, not a printer setup.
